@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Roots Group of Companies in Amsterdam. Get in touch for staffing, cleaning, facility management, or food products inquiries.">
+  <meta name="keywords" content="contact Roots Group, Amsterdam business contact, staffing inquiry Netherlands, cleaning services contact">
+  <meta property="og:title" content="Contact Us — Get In Touch | Roots Group">
+  <meta property="og:description" content="Reach out to Roots Group of Companies. We'd love to hear from you.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <title>Contact Us — Get In Touch | Roots Group</title>
+  <link rel="icon" type="image/png" href="logos/rootsgroupofservices_favicon_.png">
+  <link rel="canonical" href="https://rootsgroupofservices.nl/contact.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Roots Group of Companies",
+    "description": "Get in touch with Roots Group of Companies.",
+    "url": "https://rootsgroupofservices.nl/contact.html"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div id="navbar-container"></div>
+
+  <!-- PAGE CONTENT -->
+  <main>
+    <!-- HERO -->
+    <section class="hero hero--sm" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600&q=80');">
+      <div class="hero__overlay"></div>
+      <div class="container">
+        <div class="hero__content reveal">
+          <span class="section-label">Get In Touch</span>
+          <h1>Contact Us</h1>
+          <p>Have a question or ready to get started? We'd love to hear from you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col" style="gap: var(--sp-12);">
+          <!-- Contact Form -->
+          <div class="reveal">
+            <span class="section-label">Send a Message</span>
+            <h2>Let's Talk</h2>
+            <p style="color: var(--clr-neutral-600); margin-bottom: var(--sp-8);">
+              Fill out the form below and we'll get back to you within 24 hours.
+            </p>
+            
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+                <span class="form-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com">
+                <span class="form-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+31 6 1234 5678">
+                <span class="form-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="company">Company (Optional)</label>
+                <input type="text" id="company" name="company" placeholder="Your company name">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a topic...</option>
+                  <option value="staffing">Staffing Services (Arbexo B.V.)</option>
+                  <option value="cleaning">Cleaning Services (Roots Clean Up B.V.)</option>
+                  <option value="facility">Facility Management (Roots Services B.V.)</option>
+                  <option value="food-trading">Food Trading (Uni Foods)</option>
+                  <option value="natural-foods">Natural Foods (Mom's Natural)</option>
+                  <option value="partnership">Partnership Inquiry</option>
+                  <option value="careers">Career Opportunities</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                <span class="form-error"></span>
+              </div>
+              
+              <div class="form-group form-checkbox">
+                <input type="checkbox" id="privacy" name="privacy" required>
+                <label for="privacy">I agree to the privacy policy and consent to being contacted.</label>
+                <span class="form-error"></span>
+              </div>
+              
+              <button type="submit" class="btn btn--primary btn--lg" style="width: 100%;">
+                <i data-lucide="send"></i> Send Message
+              </button>
+              
+              <div class="form-success" style="display: none;">
+                <i data-lucide="check-circle"></i>
+                <p>Thank you! Your message has been sent. We'll get back to you soon.</p>
+              </div>
+            </form>
+          </div>
+          
+          <!-- Contact Info -->
+          <div class="reveal reveal--right">
+            <span class="section-label">Contact Information</span>
+            <h2>Reach Out Directly</h2>
+            <p style="color: var(--clr-neutral-600); margin-bottom: var(--sp-8);">
+              Prefer to reach out directly? Here's how you can contact us.
+            </p>
+            
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="contact-info-item__icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="contact-info-item__content">
+                  <h4>Office Address</h4>
+                  <p>Keienbergweg 38 A<br>1101 GE Amsterdam<br>Netherlands</p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <div class="contact-info-item__icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="contact-info-item__content">
+                  <h4>Email</h4>
+                  <p>
+                    <a href="mailto:Info@rootsgroupofcompanies.com">Info@rootsgroupofcompanies.com</a>
+                  </p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <div class="contact-info-item__icon">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="contact-info-item__content">
+                  <h4>Phone</h4>
+                  <p>
+                    <a href="tel:+31639216200">+31 639 216 200</a>
+                  </p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <div class="contact-info-item__icon">
+                  <i data-lucide="clock"></i>
+                </div>
+                <div class="contact-info-item__content">
+                  <h4>Business Hours</h4>
+                  <p>Monday - Friday: 9:00 - 18:00<br>Saturday: 10:00 - 14:00<br>Sunday: Closed</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="contact-social">
+              <h4>Follow Us</h4>
+              <div class="social-links">
+                <a href="https://linkedin.com/company/rootsgroupofservices" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <i data-lucide="linkedin"></i>
+                </a>
+                <a href="https://www.instagram.com/roots_group_of_companies/" target="_blank" rel="noopener" aria-label="Instagram">
+                  <i data-lucide="instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/share/1A8g5Ag3f5/" target="_blank" rel="noopener" aria-label="Facebook">
+                  <i data-lucide="facebook"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY CONTACTS -->
+    <section class="section bg-light">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">Direct Lines</span>
+          <h2>Contact Our Companies Directly</h2>
+        </div>
+        <div class="grid grid--3 stagger">
+          <div class="company-contact-card reveal">
+            <h3>Arbexo B.V.</h3>
+            <p>Professional Staffing</p>
+            <ul>
+              <li><i data-lucide="mail"></i> <a href="mailto:info@arbexo.nl">info@arbexo.nl</a></li>
+              <li><i data-lucide="phone"></i> <a href="tel:+31639216200">+31 639 216 200</a></li>
+              <li><i data-lucide="globe"></i> <a href="https://arbexo.nl" target="_blank" rel="noopener">arbexo.nl</a></li>
+            </ul>
+          </div>
+          <div class="company-contact-card reveal">
+            <h3>Roots Clean Up B.V.</h3>
+            <p>Residential Cleaning</p>
+            <ul>
+              <li><i data-lucide="mail"></i> <a href="mailto:info@rootscleanup.nl">info@rootscleanup.nl</a></li>
+              <li><i data-lucide="phone"></i> <a href="tel:+31639216200">+31 639 216 200</a></li>
+              <li><i data-lucide="globe"></i> <a href="https://rootscleanup.nl" target="_blank" rel="noopener">rootscleanup.nl</a></li>
+            </ul>
+          </div>
+          <div class="company-contact-card reveal">
+            <h3>Roots Services B.V.</h3>
+            <p>Facility Management</p>
+            <ul>
+              <li><i data-lucide="mail"></i> <a href="mailto:info@rootsservices.nl">info@rootsservices.nl</a></li>
+              <li><i data-lucide="phone"></i> <a href="tel:+31639216200">+31 639 216 200</a></li>
+              <li><i data-lucide="globe"></i> <a href="https://rootsservices.nl" target="_blank" rel="noopener">rootsservices.nl</a></li>
+            </ul>
+          </div>
+          <div class="company-contact-card reveal">
+            <h3>Uni Foods</h3>
+            <p>Ethnic Groceries</p>
+            <ul>
+              <li><i data-lucide="mail"></i> <a href="mailto:Info@unifoods.nl">Info@unifoods.nl</a></li>
+              <li><i data-lucide="globe"></i> <a href="https://unifoods.nl" target="_blank" rel="noopener">unifoods.nl</a></li>
+            </ul>
+          </div>
+          <div class="company-contact-card reveal">
+            <h3>Mom's Natural Foods</h3>
+            <p>Healthy Snacks</p>
+            <ul>
+              <li><i data-lucide="mail"></i> <a href="mailto:info@momsnaturalfoods.nl">info@momsnaturalfoods.nl</a></li>
+              <li><i data-lucide="globe"></i> <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener">momsnaturalfoods.nl</a></li>
+            </ul>
+          </div>
+          <div class="company-contact-card reveal">
+            <h3>Roots Group HQ</h3>
+            <p>Holding Company</p>
+            <ul>
+              <li><i data-lucide="mail"></i> <a href="mailto:Info@rootsgroupofcompanies.com">Info@rootsgroupofcompanies.com</a></li>
+              <li><i data-lucide="map-pin"></i> Keienbergweg 38 A, Amsterdam</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">Find Us</span>
+          <h2>Our Location</h2>
+        </div>
+        <div class="map-container reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.8584456789!2d4.9365!3d52.3123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c60b9d1c8e2a1b%3A0x123456789!2sKeienbergweg%2038%2C%201101%20GE%20Amsterdam%2C%20Netherlands!5e0!3m2!1sen!2snl!4v1700000000000!5m2!1sen!2snl"
+            width="100%"
+            height="450"
+            style="border:0; border-radius: var(--radius-lg);"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Roots Group Office Location">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section bg-light">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="container--narrow">
+          <div class="accordion-item reveal">
+            <div class="accordion-header">
+              <span>What services does Roots Group offer?</span>
+              <i data-lucide="chevron-down"></i>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body__inner">
+                <p>Roots Group operates five companies: Arbexo (professional staffing), Roots Clean Up B.V. (residential cleaning), Roots Services B.V. (facility management, HVAC, electrical, solar), Uni Foods (ethnic groceries), and Mom's Natural Foods (healthy granola and snacks).</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <div class="accordion-header">
+              <span>Where are you located?</span>
+              <i data-lucide="chevron-down"></i>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body__inner">
+                <p>Our headquarters is located at Keienbergweg 38 A, 1101 GE Amsterdam, Netherlands. We serve clients throughout Amsterdam and across the Netherlands.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <div class="accordion-header">
+              <span>How can I request a quote?</span>
+              <i data-lucide="chevron-down"></i>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body__inner">
+                <p>You can request a quote by filling out the contact form on this page, emailing us directly, or calling our office. Select the relevant service in the subject dropdown and provide details about your needs.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <div class="accordion-header">
+              <span>Are you hiring?</span>
+              <i data-lucide="chevron-down"></i>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body__inner">
+                <p>Yes! We're always looking for talented individuals. Visit our <a href="careers.html">Careers page</a> to see current openings, or submit a general application through this contact form by selecting "Career Opportunities" as the subject.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal">
+            <div class="accordion-header">
+              <span>What are your response times?</span>
+              <i data-lucide="chevron-down"></i>
+            </div>
+            <div class="accordion-body">
+              <div class="accordion-body__inner">
+                <p>We aim to respond to all inquiries within 24 business hours. For urgent matters, we recommend calling us directly during business hours (Monday-Friday, 9:00-18:00).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <div id="footer-container"></div>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/+31639216200"
+     class="whatsapp-float"
+     aria-label="Chat on WhatsApp"
+     target="_blank"
+     rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/language.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

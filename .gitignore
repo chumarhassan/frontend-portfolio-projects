@@ -1,0 +1,14 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated browser profiles and cache folders
+**/__chrome_test_profile/
+**/__chrome_http_profile/
+
+# Dependencies / generated output
+node_modules/
+dist/
+build/
+

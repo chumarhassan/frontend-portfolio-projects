@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Cleaning Services - Residential, Commercial, Deep Cleaning, Carpet & Window Cleaning in Netherlands.">
+    <title>Our Services | FriendsCleaningUp</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="preloader">
+        <div class="logo-container">
+            <div class="logo-circle">
+                <img src="img/logo.png" alt="FriendsCleaningUp Logo" style="width: 80%; height: 80%; object-fit: contain;">
+                <div class="logo-dot"></div>
+            </div>
+        </div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand">
+                <div class="navbar-logo-icon">
+                    <img src="img/logo.png" alt="FriendsCleaningUp Logo">
+                </div>
+                <div class="navbar-logo-text">FriendsCleaningUp</div>
+            </a>
+            <div class="navbar-menu">
+                <a href="index.html" class="nav-link" data-translate="navHome">Home</a>
+                <a href="about.html" class="nav-link" data-translate="navAbout">About</a>
+                <a href="services.html" class="nav-link" data-translate="navServices">Services</a>
+                <a href="portfolio.html" class="nav-link" data-translate="navPortfolio">Portfolio</a>
+                <a href="contact.html" class="nav-link" data-translate="navContact">Contact</a>
+                <div class="language-toggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe"></i>
+                    <span>EN</span>
+                </div>
+                <div class="navbar-cta">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        <span data-translate="navBookNow">Book Now</span>
+                    </a>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    <section class="hero" style="min-height: 60vh; padding: 180px 0 100px; background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('img/service-1.jpg') center/cover no-repeat;">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-broom"></i>
+                    <span data-translate="servicesHeroBadge">Our Services</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-translate="servicesHeroTitle1">Complete Cleaning</span><br>
+                    <span class="gradient-text" data-translate="servicesHeroTitle2">Solutions</span>
+                </h1>
+                <p class="hero-description" data-translate="servicesHeroDesc">
+                    Professional cleaning services tailored to your specific needs
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="services-grid">
+                <div class="glass-card service-card">
+                    <img src="img/service-1.jpg" alt="Residential Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service1Title">Residential Cleaning</h3>
+                    <p class="service-description" data-translate="service1Desc">
+                        Transform your home into a spotless sanctuary. Our residential cleaning services cover every corner of your living space with care and precision.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service1Feature1">Kitchen deep cleaning & sanitization</li>
+                        <li data-translate="service1Feature2">Bathroom cleaning & disinfection</li>
+                        <li data-translate="service1Feature3">Living areas dusting & vacuuming</li>
+                        <li data-translate="service1Feature4">Bedroom cleaning & organization</li>
+                        <li data-translate="service1Feature5">Floor mopping & polishing</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/service-2.jpg" alt="Commercial Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service2Title">Commercial Cleaning</h3>
+                    <p class="service-description" data-translate="service2Desc">
+                        Maintain a professional, hygienic workspace for your team and clients. Customized cleaning solutions for offices and commercial properties.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service2Feature1">Office space daily maintenance</li>
+                        <li data-translate="service2Feature2">Reception & common area cleaning</li>
+                        <li data-translate="service2Feature3">Restroom sanitization</li>
+                        <li data-translate="service2Feature4">Conference room cleaning</li>
+                        <li data-translate="service2Feature5">Break room & kitchen service</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/service-3.jpg" alt="Deep Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service3Title">Deep Cleaning</h3>
+                    <p class="service-description" data-translate="service3Desc">
+                        Intensive, thorough cleaning that reaches every nook and cranny. Perfect for spring cleaning, move-ins/outs, or special occasions.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service3Feature1">Behind & under furniture cleaning</li>
+                        <li data-translate="service3Feature2">Baseboards & trim detailing</li>
+                        <li data-translate="service3Feature3">Cabinet interior cleaning</li>
+                        <li data-translate="service3Feature4">Light fixture & ceiling fan cleaning</li>
+                        <li data-translate="service3Feature5">Grout & tile deep scrubbing</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/service-4.jpg" alt="Carpet & Upholstery" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service4Title">Carpet & Upholstery</h3>
+                    <p class="service-description" data-translate="service4Desc">
+                        Professional carpet and furniture cleaning that removes deep-set stains, odors, and allergens to refresh your fabrics.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service4Feature1">Hot water extraction method</li>
+                        <li data-translate="service4Feature2">Stain & odor removal</li>
+                        <li data-translate="service4Feature3">Furniture upholstery cleaning</li>
+                        <li data-translate="service4Feature4">Area rug cleaning</li>
+                        <li data-translate="service4Feature5">Fabric protection treatment</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/feature-1.jpg" alt="Window Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service5Title">Window Cleaning</h3>
+                    <p class="service-description" data-translate="service5Desc">
+                        Crystal-clear, streak-free windows that let the light shine through. Interior and exterior window cleaning services.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service5Feature1">Interior & exterior glass cleaning</li>
+                        <li data-translate="service5Feature2">Window frame & sill cleaning</li>
+                        <li data-translate="service5Feature3">Screen removal & cleaning</li>
+                        <li data-translate="service5Feature4">Track & hardware cleaning</li>
+                        <li data-translate="service5Feature5">High-rise window services</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/team-2.jpg" alt="Move-In/Out Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service7Title">Move-In/Out Cleaning</h3>
+                    <p class="service-description" data-translate="service7Desc">
+                        Comprehensive cleaning for empty properties. Ensure your old place is spotless or your new home is move-in ready.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service7Feature1">Complete property deep clean</li>
+                        <li data-translate="service7Feature2">Appliance interior cleaning</li>
+                        <li data-translate="service7Feature3">Cabinet & closet cleaning</li>
+                        <li data-translate="service7Feature4">Wall spot cleaning</li>
+                        <li data-translate="service7Feature5">Final walk-through ready</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/team-3.jpg" alt="Post-Construction Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service8Title">Post-Construction</h3>
+                    <p class="service-description" data-translate="service8Desc">
+                        Specialized cleaning after renovations or construction. Remove dust, debris, and make your space livable again.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service8Feature1">Construction dust removal</li>
+                        <li data-translate="service8Feature2">Paint & adhesive cleanup</li>
+                        <li data-translate="service8Feature3">Window & surface polishing</li>
+                        <li data-translate="service8Feature4">Debris & material disposal</li>
+                        <li data-translate="service8Feature5">Final detailing & touch-ups</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/blog-1.jpg" alt="Eco-Friendly Cleaning" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service6Title">Eco-Friendly Cleaning</h3>
+                    <p class="service-description" data-translate="service6Desc">
+                        Green cleaning solutions that are safe for your family, pets, and the environment without compromising effectiveness.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service6Feature1">Plant-based cleaning products</li>
+                        <li data-translate="service6Feature2">Non-toxic sanitizers</li>
+                        <li data-translate="service6Feature3">Biodegradable materials</li>
+                        <li data-translate="service6Feature4">Low-water consumption methods</li>
+                        <li data-translate="service6Feature5">Sustainable practices</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+                <div class="glass-card service-card">
+                    <img src="img/blog-2.jpg" alt="Disinfection Services" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px auto; display: block;">
+                    <h3 class="service-title" data-translate="service9Title">Disinfection Services</h3>
+                    <p class="service-description" data-translate="service9Desc">
+                        Professional-grade disinfection to eliminate viruses, bacteria, and germs. Keep your space healthy and safe.
+                    </p>
+                    <ul class="service-features">
+                        <li data-translate="service9Feature1">EPA-approved disinfectants</li>
+                        <li data-translate="service9Feature2">High-touch surface sanitization</li>
+                        <li data-translate="service9Feature3">Electrostatic spraying</li>
+                        <li data-translate="service9Feature4">Healthcare-grade protocols</li>
+                        <li data-translate="service9Feature5">Regular maintenance programs</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="serviceGetQuote">Get Quote</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge" data-translate="servicesProcessBadge">Our Process</div>
+                <h2 class="section-title" data-translate="servicesProcessTitle">How We <span class="gradient-text">Work</span></h2>
+                <p class="section-description" data-translate="servicesProcessDesc">
+                    A simple, straightforward process to get your space sparkling clean
+                </p>
+            </div>
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="servicesProcess1Title">1. Contact Us</h4>
+                        <p data-translate="servicesProcess1Desc">Reach out via phone, email, or our contact form</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="servicesProcess2Title">2. Get a Quote</h4>
+                        <p data-translate="servicesProcess2Desc">Receive a detailed, transparent quote for your cleaning needs</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="servicesProcess3Title">3. Schedule Service</h4>
+                        <p data-translate="servicesProcess3Desc">Choose a convenient time that works for your schedule</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="servicesProcess4Title">4. Professional Cleaning</h4>
+                        <p data-translate="servicesProcess4Desc">Our expert team delivers exceptional results</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="servicesProcess5Title">5. Quality Inspection</h4>
+                        <p data-translate="servicesProcess5Desc">We ensure every detail meets our high standards</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-smile-beam"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="servicesProcess6Title">6. Enjoy Your Space</h4>
+                        <p data-translate="servicesProcess6Desc">Relax in your spotless, fresh environment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center" style="margin-bottom: 60px;">
+                <div class="section-badge" data-translate="servicesGuaranteeBadge">Our Promise</div>
+                <h2 class="section-title" data-translate="servicesGuaranteeTitle">The FriendsCleaningUp <span class="gradient-text">Guarantee</span></h2>
+                <p class="section-description" data-translate="servicesGuaranteeDesc">Your satisfaction is our top priority</p>
+            </div>
+            <div class="services-grid" style="margin-bottom: 80px;">
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 25px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-check-circle" style="font-size: 2.5rem; color: white;"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="servicesGuarantee1Title">100% Satisfaction</h3>
+                    <p class="service-description" data-translate="servicesGuarantee1Desc">
+                        If you're not completely happy with our service, we'll return and re-clean at no extra charge. Your satisfaction is guaranteed.
+                    </p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 25px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-shield-alt" style="font-size: 2.5rem; color: white;"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="servicesGuarantee2Title">Fully Insured</h3>
+                    <p class="service-description" data-translate="servicesGuarantee2Desc">
+                        All our services are covered by comprehensive insurance. Your property and belongings are fully protected while we clean.
+                    </p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 25px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-leaf" style="font-size: 2.5rem; color: white;"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="servicesGuarantee3Title">Eco-Friendly</h3>
+                    <p class="service-description" data-translate="servicesGuarantee3Desc">
+                        We use only environmentally safe, biodegradable products that are gentle on the planet and safe for your family and pets.
+                    </p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 25px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-dollar-sign" style="font-size: 2.5rem; color: white;"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="servicesGuarantee4Title">Transparent Pricing</h3>
+                    <p class="service-description" data-translate="servicesGuarantee4Desc">
+                        No hidden fees or surprise charges. You'll know exactly what you're paying for before we start. Honest pricing, every time.
+                    </p>
+                </div>
+            </div>
+            <div class="glass-card" style="text-align: center; padding: 80px 60px;">
+                <div class="section-badge" data-translate="servicesCTA1Badge">Ready to Get Started?</div>
+                <h2 class="section-title" style="margin-bottom: 30px;" data-translate="servicesCTA1Title">
+                    Book Your Service <span class="gradient-text">Today</span>
+                </h2>
+                <p class="section-description" style="margin-bottom: 50px; max-width: 700px; margin-left: auto; margin-right: auto;" data-translate="servicesCTA1Desc">
+                    Experience professional cleaning that transforms your space. Contact us now for a free consultation and discover The FriendsCleaningUp difference.
+                </p>
+                <div class="hero-cta">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-calendar-check"></i>
+                        <span data-translate="servicesCTA1Button1">Schedule Cleaning</span>
+                    </a>
+                    <a href="tel:+31639216200" class="btn btn-outline btn-lg">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="servicesCTA1Button2">Call Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="glass-card" style="text-align: center; padding: 80px 60px;">
+                <div class="section-badge" data-translate="servicesCTA2Badge">Ready to Book?</div>
+                <h2 class="section-title" style="margin-bottom: 30px;" data-translate="servicesCTA2Title">
+                    Get Your <span class="gradient-text">Free Quote</span>
+                </h2>
+                <p class="section-description" style="margin-bottom: 50px; max-width: 700px; margin-left: auto; margin-right: auto;" data-translate="servicesCTA2Desc">
+                    Contact us today for a customized cleaning plan and transparent pricing.
+                </p>
+                <div class="hero-cta">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i>
+                        <span data-translate="servicesCTA2Button1">Contact Us</span>
+                    </a>
+                    <a href="tel:+31639216200" class="btn btn-outline btn-lg">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="servicesCTA2Button2">+31 639216200</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon"><img src="img/logo.png" alt="FriendsCleaningUp Logo"></div>
+                            <div class="footer-logo-text">FriendsCleaningUp</div>
+                        </div>
+                        <p class="footer-description" data-translate="footerDescription">
+                            Premium cleaning services in Netherlands. We bring excellence, reliability, and sparkle to every space we touch.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Residential Cleaning</a></li>
+                            <li><a href="services.html">Commercial Cleaning</a></li>
+                            <li><a href="services.html">Deep Cleaning</a></li>
+                            <li><a href="services.html">Carpet Cleaning</a></li>
+                            <li><a href="services.html">Window Cleaning</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-phone"></i> +31 639216200</li>
+                            <li><i class="fas fa-envelope"></i> hello@friendscleaningup.com</li>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business District, Amsterdam</li>
+                            <li><i class="fas fa-clock"></i> Mon-Sat: 8AM-8PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-inner">
+                    <p class="copyright" data-translate="footerCopyright">&copy; 2025 FriendsCleaningUp. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html" data-translate="footerPrivacy">Privacy Policy</a>
+                        <a href="terms.html" data-translate="footerTerms">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    <a href="https://wa.me/31639216200?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20cleaning%20services" class="whatsapp-float" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

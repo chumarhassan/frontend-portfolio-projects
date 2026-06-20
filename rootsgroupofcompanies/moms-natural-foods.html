@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mom's Natural Foods — Homemade granola, energy bars, and healthy snacks. Natural ingredients, no preservatives. Amsterdam's favorite healthy brand.">
+  <meta name="keywords" content="Mom's Natural Foods, granola Amsterdam, healthy snacks Netherlands, natural foods, energy bars, organic granola, homemade granola">
+  <meta property="og:title" content="Mom's Natural Foods — Homemade Granola & Healthy Snacks | Roots Group">
+  <meta property="og:description" content="Wholesome goodness made with love. Natural granola, energy bars, and healthy snacks with no preservatives.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=1200&q=80">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <title>Mom's Natural Foods — Homemade Granola & Healthy Snacks | Roots Group</title>
+  <link rel="icon" type="image/png" href="logos/rootsgroupofservices_favicon_.png">
+  <link rel="canonical" href="https://rootsgroupofservices.nl/moms-natural-foods.html">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Mom's Natural Foods",
+    "url": "https://momsnaturalfoods.nl",
+    "description": "Homemade granola/muesli and natural healthy snacks made with premium natural ingredients.",
+    "email": "info@momsnaturalfoods.nl",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Roots Group of Companies"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div id="navbar-container"></div>
+
+  <!-- PAGE CONTENT -->
+  <main>
+    <!-- HERO -->
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=1600&q=80');">
+      <div class="hero__overlay"></div>
+      <div class="container">
+        <div class="hero__content reveal">
+          <span class="section-label">Mom's Natural Foods</span>
+          <h1>Wholesome Goodness Made with Love</h1>
+          <p>Homemade granola, muesli, and healthy snacks crafted from premium natural ingredients. No preservatives, just pure goodness.</p>
+          <div class="hero__actions">
+            <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+              <i data-lucide="shopping-cart"></i> Shop Now
+            </a>
+            <a href="#products" class="btn btn--outline-white btn--lg">
+              <i data-lucide="grid"></i> View Products
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="section bg-light">
+      <div class="container">
+        <div class="grid grid--4 stagger">
+          <div class="feature-card reveal text-center">
+            <div class="feature-card__icon">
+              <i data-lucide="leaf"></i>
+            </div>
+            <h3>100% Natural</h3>
+            <p>Pure ingredients, no artificial additives</p>
+          </div>
+          <div class="feature-card reveal text-center">
+            <div class="feature-card__icon">
+              <i data-lucide="heart"></i>
+            </div>
+            <h3>Homemade</h3>
+            <p>Crafted in small batches with care</p>
+          </div>
+          <div class="feature-card reveal text-center">
+            <div class="feature-card__icon">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <h3>No Preservatives</h3>
+            <p>Fresh, clean, healthy ingredients</p>
+          </div>
+          <div class="feature-card reveal text-center">
+            <div class="feature-card__icon">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>Only the finest natural ingredients</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col">
+          <div class="reveal">
+            <span class="section-label">Our Story</span>
+            <h2>Made Like Mom Used to Make</h2>
+            <p style="color: var(--clr-neutral-600); margin-bottom: var(--sp-6); line-height: 1.8;">
+              Mom's Natural Foods was born from a simple belief: healthy food should taste amazing. We started in a small kitchen, creating granola recipes that our families loved — recipes passed down and perfected over generations.
+            </p>
+            <p style="color: var(--clr-neutral-600); margin-bottom: var(--sp-6); line-height: 1.8;">
+              Today, we continue that tradition, crafting each batch with the same love and attention to detail. Our granola and snacks are made with premium nuts, seeds, honey, and dried fruits — no shortcuts, no preservatives, just wholesome goodness.
+            </p>
+            <div class="flex gap-4" style="flex-wrap: wrap;">
+              <div class="cert-badge">
+                <i data-lucide="award"></i> Premium Ingredients
+              </div>
+              <div class="cert-badge">
+                <i data-lucide="heart"></i> Made with Love
+              </div>
+            </div>
+          </div>
+          <div class="reveal reveal--right">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=800&q=80" alt="Fresh granola" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-xl);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="section bg-light">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">Our Products</span>
+          <h2>Wholesome Granola Collection</h2>
+        </div>
+        <div class="grid grid--4 stagger">
+          <!-- Product 1 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=400&q=80" alt="Classic Honey Granola">
+            </div>
+            <div class="product-card__body">
+              <h3>Classic Honey Granola</h3>
+              <p>Oats, almonds, honey, coconut</p>
+              <div class="product-card__price">€8.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?w=400&q=80" alt="Berry Blast Muesli">
+            </div>
+            <div class="product-card__body">
+              <h3>Berry Blast Muesli</h3>
+              <p>Mixed berries, oats, seeds</p>
+              <div class="product-card__price">€9.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?w=400&q=80" alt="Chocolate Crunch">
+            </div>
+            <div class="product-card__body">
+              <h3>Chocolate Crunch</h3>
+              <p>Dark chocolate, hazelnuts, oats</p>
+              <div class="product-card__price">€10.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400&q=80" alt="Tropical Paradise">
+            </div>
+            <div class="product-card__body">
+              <h3>Tropical Paradise</h3>
+              <p>Mango, pineapple, coconut, macadamia</p>
+              <div class="product-card__price">€11.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=400&q=80" alt="Nutty Delight">
+            </div>
+            <div class="product-card__body">
+              <h3>Nutty Delight</h3>
+              <p>Almonds, cashews, walnuts, pecans</p>
+              <div class="product-card__price">€12.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=400&q=80" alt="Apple Cinnamon">
+            </div>
+            <div class="product-card__body">
+              <h3>Apple Cinnamon</h3>
+              <p>Dried apple, cinnamon, oats, raisins</p>
+              <div class="product-card__price">€8.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&q=80" alt="Energy Bars Pack">
+            </div>
+            <div class="product-card__body">
+              <h3>Energy Bars Pack</h3>
+              <p>Dates, nuts, seeds, honey (6 bars)</p>
+              <div class="product-card__price">€14.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card reveal">
+            <div class="product-card__image">
+              <img src="https://images.unsplash.com/photo-1486875211535-0f7a8ef1d97f?w=400&q=80" alt="Breakfast Bundle">
+            </div>
+            <div class="product-card__body">
+              <h3>Breakfast Bundle</h3>
+              <p>3 granola varieties (Classic, Berry, Nutty)</p>
+              <div class="product-card__price">€24.99</div>
+              <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT MAKES US SPECIAL -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">Why Mom's</span>
+          <h2>What Makes Us Special</h2>
+        </div>
+        <div class="grid grid--3 stagger">
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i data-lucide="utensils"></i>
+            </div>
+            <h3>Small Batch Production</h3>
+            <p>Each batch is carefully crafted to ensure consistent quality and freshness. We never mass-produce.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i data-lucide="ban"></i>
+            </div>
+            <h3>Clean Ingredients</h3>
+            <p>No artificial preservatives, no refined sugars, no unnecessary additives. Just real, wholesome ingredients.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i data-lucide="recycle"></i>
+            </div>
+            <h3>Eco-Friendly Packaging</h3>
+            <p>Our packaging is recyclable and we're working towards fully compostable options.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUTRITION CALLOUT -->
+    <section class="section bg-primary text-white">
+      <div class="container">
+        <div class="two-col" style="align-items: center;">
+          <div class="reveal">
+            <h2 style="color: white;">Nutrition That Nourishes</h2>
+            <p style="color: rgba(255,255,255,0.9); margin-bottom: var(--sp-6); line-height: 1.8;">
+              Our granola is packed with nutrients your body needs:
+            </p>
+            <ul style="color: rgba(255,255,255,0.9); line-height: 2; list-style: none;">
+              <li><i data-lucide="check-circle" style="width: 20px; height: 20px; display: inline; vertical-align: middle; margin-right: 8px;"></i> Whole grain oats for sustained energy</li>
+              <li><i data-lucide="check-circle" style="width: 20px; height: 20px; display: inline; vertical-align: middle; margin-right: 8px;"></i> Nuts and seeds for healthy fats</li>
+              <li><i data-lucide="check-circle" style="width: 20px; height: 20px; display: inline; vertical-align: middle; margin-right: 8px;"></i> Natural honey for sweetness</li>
+              <li><i data-lucide="check-circle" style="width: 20px; height: 20px; display: inline; vertical-align: middle; margin-right: 8px;"></i> Dried fruits for vitamins</li>
+              <li><i data-lucide="check-circle" style="width: 20px; height: 20px; display: inline; vertical-align: middle; margin-right: 8px;"></i> High fiber for digestive health</li>
+            </ul>
+          </div>
+          <div class="reveal reveal--right">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=800&q=80" alt="Healthy granola bowl" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-xl);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section bg-light">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">Reviews</span>
+          <h2>What Our Customers Say</h2>
+        </div>
+        <div class="testimonial-carousel reveal">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-card__quote">Best granola I've ever tasted! The Classic Honey is my daily breakfast now. You can taste the quality in every bite.</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__author-info">
+                    <strong>Sophie van den Berg</strong>
+                    <span>Amsterdam</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-card__quote">My kids love the Chocolate Crunch! Finally a healthy snack they actually want to eat. Thank you Mom's Natural Foods!</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__author-info">
+                    <strong>Maria Bakker</strong>
+                    <span>Utrecht</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-card__quote">The energy bars are perfect for my morning runs. Natural ingredients with real energy. Much better than commercial bars.</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__author-info">
+                    <strong>Jan de Groot</strong>
+                    <span>Fitness Enthusiast, Rotterdam</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-card__quote">I order the Breakfast Bundle every month. The variety is great and everything stays fresh. Love supporting local businesses!</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__author-info">
+                    <strong>Emma Visser</strong>
+                    <span>Den Haag</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="testimonial-card">
+                <p class="testimonial-card__quote">As someone with dietary restrictions, I appreciate the clean ingredients list. No hidden additives. Just pure, delicious granola.</p>
+                <div class="testimonial-card__author">
+                  <div class="testimonial-card__author-info">
+                    <strong>Lisa Jansen</strong>
+                    <span>Nutritionist, Amsterdam</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-prev" aria-label="Previous testimonial">
+              <i data-lucide="chevron-left"></i>
+            </button>
+            <div class="carousel-dots"></div>
+            <button class="carousel-next" aria-label="Next testimonial">
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label">Contact Us</span>
+          <h2>Get In Touch</h2>
+        </div>
+        <div class="grid grid--2 stagger" style="max-width: 600px; margin: 0 auto;">
+          <div class="contact-info-card reveal">
+            <div class="contact-info-card__icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <h3>Email</h3>
+            <p><a href="mailto:info@momsnaturalfoods.nl">info@momsnaturalfoods.nl</a></p>
+          </div>
+          <div class="contact-info-card reveal">
+            <div class="contact-info-card__icon">
+              <i data-lucide="globe"></i>
+            </div>
+            <h3>Website</h3>
+            <p><a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener">momsnaturalfoods.nl</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container reveal">
+        <h2>Start Your Day the Healthy Way</h2>
+        <p>Order now and experience the taste of homemade goodness.</p>
+        <div class="flex-center gap-4" style="flex-wrap: wrap;">
+          <a href="https://momsnaturalfoods.nl" target="_blank" rel="noopener" class="btn btn--gold btn--lg">
+            <i data-lucide="shopping-cart"></i> Shop Now
+          </a>
+          <a href="contact.html" class="btn btn--outline-white btn--lg">
+            <i data-lucide="mail"></i> Contact Us
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <div id="footer-container"></div>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/+31612345678"
+     class="whatsapp-float"
+     aria-label="Chat on WhatsApp"
+     target="_blank"
+     rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/language.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

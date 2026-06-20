@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Send a cake request to Scoopie & Co for custom cakes, classic cakes, premium cakes, cookies, brownies, gift boxes and floral cupcake bouquets." />
+  <meta property="og:title" content="Order Request | Scoopie & Co" />
+  <meta property="og:description" content="Choose an existing cake or upload inspiration pictures for a custom cake request." />
+  <title>Order Request | Scoopie & Co Swedish Cakes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-splash" aria-hidden="true"><img src="../assets/images/scoopie-logo.jpeg" alt="" /><span>Scoopie & Co</span></div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="../index.html" data-transition><img src="../assets/images/scoopie-logo.jpeg" alt="Scoopie & Co logo" /><span>Scoopie & Co</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Open menu</span><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html" data-transition>Home</a>
+        <a href="about.html" data-transition>About</a>
+        <a href="cakes.html" data-transition>Cakes</a>
+        <a href="gifts.html" data-transition>Gifts</a>
+        <a href="menu.html" data-transition>Menu</a>
+        <a href="contact.html" data-transition>Contact</a>
+      </div>
+      <a class="nav-cta" href="#order">Order request</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero section-shell">
+      <p class="eyebrow reveal">Cake request</p>
+      <h1 class="reveal">Tell us what you would love to order.</h1>
+      <p class="hero-text reveal">Use this form to choose an existing Scoopie & Co item or send a custom cake inspiration request. Each request path stays clear, simple and easy to review.</p>
+    </section>
+
+    <section class="section-shell contact-order">
+      <div class="contact-panel">
+        <aside class="contact-copy reveal">
+          <p class="eyebrow">Contact Scoopie & Co</p>
+          <h2>Fresh cakes, clear requests.</h2>
+          <p>Scoopie & Co prepares homemade classic cakes, premium cakes, cookies, brownies, brookies, gift boxes and floral cupcake bouquets fresh to order. Choose an item from the menu, pick the size or package, then add the event date, pickup or delivery preference and any notes.</p>
+          <p>For a custom cake, use the inspiration upload path instead. Add one or more reference pictures so the design direction, colors and message are easy to understand. The total upload size should stay under 10MB.</p>
+          <div class="contact-list">
+            <a href="mailto:Scoopieandco@outlook.com" aria-label="Email Scoopie and Co">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+              <span>Scoopieandco@outlook.com</span>
+            </a>
+            <span>
+              <b class="currency-badge">kr</b>
+              Menu prices are listed on each item. Custom cake prices are confirmed after review.
+            </span>
+          </div>
+        </aside>
+
+        <form class="order-form reveal" id="order" action="https://usebasin.com/f/f38f05e45df3" method="POST" enctype="multipart/form-data" accept-charset="UTF-8" novalidate>
+          <input type="hidden" name="subject" value="New Scoopie & Co cake request" />
+          <input type="hidden" name="_subject" value="New Scoopie & Co cake request" />
+          <input type="hidden" name="selected_price" value="" />
+          <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <div class="form-header">
+            <p class="eyebrow">Order form</p>
+            <h2>Request details</h2>
+          </div>
+
+          <div class="form-grid">
+            <fieldset class="request-mode full">
+              <legend>Request type</legend>
+              <div class="request-mode-options">
+                <label class="request-mode-card">
+                  <input type="radio" name="request_mode" value="existing" checked />
+                  <span><b>Existing menu item</b><small>Choose a cake, small treat, gift box or bouquet already listed on the website.</small></span>
+                </label>
+                <label class="request-mode-card">
+                  <input type="radio" name="request_mode" value="custom" />
+                  <span><b>Custom inspiration</b><small>Upload pictures for one personal cake design request.</small></span>
+                </label>
+              </div>
+            </fieldset>
+            <label>Your name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>Phone number
+              <input type="tel" name="phone" autocomplete="tel" />
+            </label>
+            <label class="menu-item-field">Choose from menu
+              <select name="cake_type" required>
+                <option value="">Select a Scoopie & Co item</option>
+              </select>
+              <span class="field-help">Choose from the picture list below. This selection is sent with the request.</span>
+              <div class="item-picker" data-item-picker role="listbox" aria-label="Scoopie & Co menu items" tabindex="0"></div>
+            </label>
+            <label>Event date
+              <input type="date" name="eventDate" required />
+            </label>
+            <label class="size-field">Size or package
+              <select name="size_or_quantity" required>
+                <option value="">Select a size or package</option>
+              </select>
+              <span class="field-help" data-selected-price-note>Select a menu item first.</span>
+            </label>
+            <label class="quantity-field">Quantity
+              <input type="number" name="quantity" min="1" step="1" value="1" disabled />
+              <span class="field-help" data-quantity-help>Quantity is available for small treats like cookies, brownies and brookies.</span>
+            </label>
+            <label>Delivery or pickup
+              <select name="delivery_preference" required>
+                <option value="">Select preference</option>
+                <option>Pickup</option>
+                <option>Delivery if available nearby</option>
+                <option>Not sure yet</option>
+              </select>
+            </label>
+            <label class="full upload-field">Upload inspiration pictures
+              <input type="file" name="inspiration_image" accept="image/png,image/jpeg,image/jpg,image/webp" />
+              <span class="field-help">Required only for custom inspiration. Upload one JPG, PNG or WebP picture. Keep it under 10MB for the most reliable delivery.</span>
+            </label>
+            <label class="full">Message
+              <textarea name="message" placeholder="Tell us the occasion, colors, text on cake, allergies, pickup or delivery details, or design notes." required></textarea>
+            </label>
+          </div>
+
+          <p class="form-note">After you send the request, Scoopie & Co will review the details and reply with availability. Custom cake pricing is confirmed after the inspiration is reviewed.</p>
+          <button class="button primary form-submit" type="submit">Place Order Request</button>
+          <p class="form-success" hidden>Sending your cake request securely to Scoopie & Co...</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="../index.html" data-transition><img src="../assets/images/scoopie-logo.jpeg" alt="Scoopie & Co logo" /><div><p>Scoopie & Co</p><span>Homemade cakes, cupcakes and desserts in Sweden.</span></div></a>
+    <div class="footer-columns">
+      <div><h2>Explore</h2><nav><a href="about.html" data-transition>About</a><a href="cakes.html" data-transition>Cakes</a><a href="gifts.html" data-transition>Gifts</a><a href="menu.html" data-transition>Menu</a><a href="contact.html" data-transition>Contact</a></nav></div>
+      <div><h2>Support</h2><nav><a href="contact.html#order">Order form</a><a href="sitemap.html" data-transition>Sitemap</a><a href="cookies.html" data-transition>Cookie policy</a></nav></div>
+      <div><h2>Contact</h2><p><a class="footer-email" href="mailto:Scoopieandco@outlook.com">Scoopieandco@outlook.com</a></p><div class="social-links" aria-label="Social links"><a href="https://www.tiktok.com/@scoopieandco" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.2c.9 1.1 2 1.8 3.4 2v3.1c-1.4-.1-2.7-.5-3.8-1.2v5.9c0 3.5-2.3 5.8-5.7 5.8-3 0-5.2-1.9-5.2-4.7 0-3 2.4-5 5.8-4.8.3 0 .6.1.9.1v3.2c-.3-.1-.7-.2-1.1-.2-1.4 0-2.3.7-2.3 1.7s.8 1.7 1.9 1.7c1.4 0 2.2-.8 2.2-2.5V3.2h3.1c.1.7.3 1.4.8 2z"/></svg></a><a href="https://www.instagram.com/scoopieandco/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zm4.5 3.8a4.2 4.2 0 1 1 0 8.4 4.2 4.2 0 0 1 0-8.4zm0 2a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4zM17.2 6.7a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg></a></div></div>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>

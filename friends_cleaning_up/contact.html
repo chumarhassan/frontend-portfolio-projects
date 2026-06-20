@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact FriendsCleaningUp - Get a free quote for professional cleaning services in Netherlands.">
+    <title>Contact Us | FriendsCleaningUp</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="preloader">
+        <div class="logo-container">
+            <div class="logo-circle">
+                <img src="img/logo.png" alt="FriendsCleaningUp Logo" style="width: 80%; height: 80%; object-fit: contain;">
+                <div class="logo-dot"></div>
+            </div>
+        </div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand">
+                <div class="navbar-logo-icon">
+                    <img src="img/logo.png" alt="FriendsCleaningUp Logo">
+                </div>
+                <div class="navbar-logo-text">FriendsCleaningUp</div>
+            </a>
+            <div class="navbar-menu">
+                <a href="index.html" class="nav-link" data-translate="navHome">Home</a>
+                <a href="about.html" class="nav-link" data-translate="navAbout">About</a>
+                <a href="services.html" class="nav-link" data-translate="navServices">Services</a>
+                <a href="portfolio.html" class="nav-link" data-translate="navPortfolio">Portfolio</a>
+                <a href="contact.html" class="nav-link" data-translate="navContact">Contact</a>
+                <div class="language-toggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe"></i>
+                    <span>EN</span>
+                </div>
+                <div class="navbar-cta">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        <span data-translate="navBookNow">Book Now</span>
+                    </a>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    <section class="hero" style="min-height: 60vh; padding: 180px 0 100px; background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('img/team-4.jpg') center/cover no-repeat;">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-envelope"></i>
+                    <span data-translate="contactHeroBadge">Get In Touch</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-translate="contactHeroTitle">Contact</span> <span class="gradient-text">Us</span>
+                </h1>
+                <p class="hero-description" data-translate="contactHeroDesc">
+                    Ready to experience premium cleaning? Let's talk about your needs
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-badge" data-translate="contactInfoBadge">Contact Information</div>
+                    <h2 style="font-size: 2.2rem; margin-bottom: 30px;"><span data-translate="contactInfoTitle">Get a</span> <span class="gradient-text">Free Quote</span></h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 40px;" data-translate="contactInfoDesc">
+                        Reach out to us through any of the following channels. We're here to help!
+                    </p>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactPhone">Phone</h4>
+                            <p>+31 639216200</p>
+                            <p style="font-size: 14px; margin-top: 5px;" data-translate="contactPhoneHours">Mon-Sat: 8AM - 8PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactEmail">Email</h4>
+                            <p>hello@friendscleaningup.com</p>
+                            <p style="font-size: 14px; margin-top: 5px;" data-translate="contactEmailReply">We reply within 24 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactLocation">Location</h4>
+                            <p>123 Business District,<br>Amsterdam, Netherlands</p>
+                            <p style="font-size: 14px; margin-top: 5px;" data-translate="contactLocationServing">Serving all of Netherlands</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactWhatsApp">WhatsApp</h4>
+                            <p>+31 639216200</p>
+                            <p style="font-size: 14px; margin-top: 5px;" data-translate="contactWhatsAppQuick">Quick responses via chat</p>
+                        </div>
+                    </div>
+                    <div style="margin-top: 40px;">
+                        <h4 style="margin-bottom: 20px;" data-translate="contactFollowUs">Follow Us</h4>
+                        <div class="footer-social">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card" style="padding: 50px;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 30px;" data-translate="contactFormTitle">Send Us a Message</h3>
+                    <form class="contact-form" action="https://formsubmit.co/contact@friendscleaning.nl" method="POST">
+                        <input type="hidden" name="_subject" value="New Submission from FriendsCleaningUp">
+                        <div class="form-group">
+                            <label for="name" data-translate="contactFormName">Full Name *</label>
+                            <input 
+                                type="text" 
+                                name="name"
+                                class="form-control" 
+                                placeholder="Your name"
+                                required
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-translate="contactFormEmail">Email Address *</label>
+                            <input 
+                                type="email" 
+                                name="email"
+                                class="form-control" 
+                                placeholder="your@email.com"
+                                required
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-translate="contactFormPhone">Phone Number</label>
+                            <input 
+                                type="tel" 
+                                name="phone"
+                                class="form-control" 
+                                placeholder="+31 639216200"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="service" data-translate="contactFormService">Service Needed</label>
+                            <select name="service" class="form-control">
+                                <option value="" data-translate="contactFormServiceSelect">Select a service</option>
+                                <option value="residential" data-translate="contactFormServiceRes">Residential Cleaning</option>
+                                <option value="commercial" data-translate="contactFormServiceCom">Commercial Cleaning</option>
+                                <option value="deep" data-translate="contactFormServiceDeep">Deep Cleaning</option>
+                                <option value="carpet" data-translate="contactFormServiceCarpet">Carpet & Upholstery</option>
+                                <option value="window" data-translate="contactFormServiceWindow">Window Cleaning</option>
+                                <option value="movein" data-translate="contactFormServiceMove">Move-In/Out Cleaning</option>
+                                <option value="construction" data-translate="contactFormServiceConst">Post-Construction</option>
+                                <option value="eco" data-translate="contactFormServiceEco">Eco-Friendly Cleaning</option>
+                                <option value="disinfection" data-translate="contactFormServiceDisinfect">Disinfection Services</option>
+                                <option value="other" data-translate="contactFormServiceOther">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-translate="contactFormMessage">Message *</label>
+                            <textarea 
+                                name="message"
+                                class="form-control" 
+                                rows="6" 
+                                placeholder="Tell us about your cleaning needs..."
+                                required
+                            ></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i>
+                            <span data-translate="contactFormSubmit">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3); padding: 0;">
+        <div class="glass-card" style="margin: 0; border-radius: 0; padding: 0; overflow: hidden; height: 450px;">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d155425.05926042102!2d4.763954608556592!3d52.35503579389374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c63fb5949a7755%3A0x6600fd4cb7c0af8d!2sAmsterdam%2C%20Netherlands!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge" data-translate="contactFAQBadge">FAQ</div>
+                <h2 class="section-title"><span data-translate="contactFAQTitle">Frequently Asked</span> <span class="gradient-text">Questions</span></h2>
+                <p class="section-description" data-translate="contactFAQDesc">Everything you need to know about our services</p>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq1Q">What areas do you serve?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq1A">
+                        We provide cleaning services throughout the Netherlands, with a primary focus on Amsterdam, Rotterdam, The Hague, Utrecht, and surrounding areas. We're happy to travel for larger commercial projects. Contact us to confirm service availability in your specific location.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq2Q">How do I get a quote?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq2A">
+                        Getting a quote is easy! Simply fill out the contact form above, call us directly, send an email, or message us on WhatsApp. We'll discuss your specific needs, space size, and preferred services, then provide a detailed, transparent quote within 24 hours - completely free and with no obligation.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq3Q">Are your cleaning products safe?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq3A">
+                        Absolutely! We use only eco-friendly, biodegradable cleaning products that are safe for your family, pets, and the environment. All our products meet EU environmental standards and are non-toxic. We can also accommodate special requests for sensitive individuals or specific product preferences.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq7Q">Do I need to provide cleaning supplies?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq7A">
+                        No need! Our team arrives fully equipped with all necessary cleaning supplies, equipment, and products. We bring professional-grade tools including vacuums, mops, microfiber cloths, and specialized cleaning solutions. This is all included in our service price.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq6Q">How long does a cleaning session take?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq6A">
+                        The duration depends on the size of your space and the type of service. A standard apartment (2-3 rooms) typically takes 2-3 hours. Larger homes or deep cleaning services may take 4-6 hours. We'll provide an accurate time estimate when you book.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq4Q">Do I need to be home during cleaning?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq4A">
+                        Not necessarily. Many of our clients prefer to be away while we clean. We can arrange secure key exchange or access codes. All our team members are background-checked, insured, and bonded for your security and peace of mind.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq5Q">What if I'm not satisfied with the service?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq5A">
+                        Your satisfaction is guaranteed! If you're not completely happy with any aspect of our cleaning, contact us within 24 hours and we'll return to re-clean the area at no additional charge. We stand behind our work 100%.
+                    </p>
+                </div>
+                <div class="glass-card" style="margin-bottom: 25px; padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq8Q">Can I schedule regular cleaning services?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq8A">
+                        Yes! We offer flexible recurring cleaning plans - weekly, bi-weekly, or monthly. Regular clients enjoy priority scheduling and discounted rates. We'll assign you a dedicated cleaning team to ensure consistency and familiarity with your space.
+                    </p>
+                </div>
+                <div class="glass-card" style="padding: 30px;">
+                    <h4 style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px; color: var(--text-primary);">
+                        <i class="fas fa-question-circle" style="color: var(--primary);"></i>
+                        <span data-translate="faq9Q">What payment methods do you accept?</span>
+                    </h4>
+                    <p style="color: var(--text-secondary); margin-left: 40px; line-height: 1.8;" data-translate="faq9A">
+                        We accept all major payment methods including cash, bank transfer, credit/debit cards (Visa, Mastercard), and digital payment platforms. Payment is due upon completion of service. For regular clients, we can arrange monthly invoicing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge" data-translate="coverageBadge">Coverage</div>
+                <h2 class="section-title"><span data-translate="coverageTitle">We Serve Netherlands</span></h2>
+                <p class="section-description" data-translate="coverageDesc">Professional cleaning services across major cities</p>
+            </div>
+            <div class="services-grid">
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🏛️</div>
+                    <h3 class="service-title" data-translate="city1Name">Amsterdam</h3>
+                    <p class="service-description" data-translate="city1Desc">Complete coverage across all districts including city center, Zuidoost, Noord, and surrounding areas.</p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🏢</div>
+                    <h3 class="service-title" data-translate="city2Name">Rotterdam</h3>
+                    <p class="service-description" data-translate="city2Desc">Serving Rotterdam and greater metropolitan area with residential and commercial cleaning excellence.</p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">⚖️</div>
+                    <h3 class="service-title" data-translate="city3Name">The Hague</h3>
+                    <p class="service-description" data-translate="city3Desc">Professional services throughout The Hague, including government buildings and residential neighborhoods.</p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🎓</div>
+                    <h3 class="service-title" data-translate="city4Name">Utrecht</h3>
+                    <p class="service-description" data-translate="city4Desc">Comprehensive cleaning solutions for Utrecht's homes, offices, and educational institutions.</p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🌷</div>
+                    <h3 class="service-title" data-translate="city5Name">Eindhoven</h3>
+                    <p class="service-description" data-translate="city5Desc">Serving the tech hub with specialized commercial and residential cleaning services.</p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🗺️</div>
+                    <h3 class="service-title" data-translate="city6Name">Groningen</h3>
+                    <p class="service-description" data-translate="city6Desc">Professional cleaning services in Northern Netherlands.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container">
+            <div class="glass-card" style="text-align: center; padding: 80px 60px;">
+                <div class="section-badge" data-translate="contactCTABadge">Ready to Get Started?</div>
+                <h2 class="section-title" style="margin-bottom: 30px;">
+                    <span data-translate="contactCTATitle">Book Your Cleaning Today</span>
+                </h2>
+                <p class="section-description" style="margin-bottom: 50px; max-width: 700px; margin-left: auto; margin-right: auto;" data-translate="contactCTADesc">
+                    Experience professional cleaning services that transform your space. Contact us now!
+                </p>
+                <div class="hero-cta">
+                    <a href="tel:+31639216200" class="btn btn-primary btn-lg">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="contactCTABtn1">Call Now: +31 639216200</span>
+                    </a>
+                    <a href="https://wa.me/31639216200?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20cleaning%20services" class="btn btn-outline btn-lg">
+                        <i class="fab fa-whatsapp"></i>
+                        <span data-translate="contactCTABtn2">WhatsApp Us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon"><img src="img/logo.png" alt="FriendsCleaningUp Logo"></div>
+                            <div class="footer-logo-text">FriendsCleaningUp</div>
+                        </div>
+                        <p class="footer-description" data-translate="footerDescription">
+                            Premium cleaning services in Netherlands. We bring excellence, reliability, and sparkle to every space we touch.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Residential Cleaning</a></li>
+                            <li><a href="services.html">Commercial Cleaning</a></li>
+                            <li><a href="services.html">Deep Cleaning</a></li>
+                            <li><a href="services.html">Carpet Cleaning</a></li>
+                            <li><a href="services.html">Window Cleaning</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-phone"></i> +31 639216200</li>
+                            <li><i class="fas fa-envelope"></i> hello@friendscleaningup.com</li>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business District, Amsterdam</li>
+                            <li><i class="fas fa-clock"></i> Mon-Sat: 8AM-8PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-inner">
+                    <p class="copyright" data-translate="footerCopyright">&copy; 2025 FriendsCleaningUp. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html" data-translate="footerPrivacy">Privacy Policy</a>
+                        <a href="terms.html" data-translate="footerTerms">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    <a href="https://wa.me/31639216200?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20cleaning%20services" class="whatsapp-float" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Thank You Modal -->
+    <div class="thank-you-modal" id="thankYouModal">
+        <div class="modal-overlay" onclick="closeThankYouModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeThankYouModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-icon">
+                <div class="success-checkmark">
+                    <div class="check-icon">
+                        <span class="icon-line line-tip"></span>
+                        <span class="icon-line line-long"></span>
+                        <div class="icon-circle"></div>
+                        <div class="icon-fix"></div>
+                    </div>
+                </div>
+            </div>
+            <h2 class="modal-title" data-translate="thankYouTitle">Thank You!</h2>
+            <p class="modal-message" data-translate="thankYouMessage">Your message has been sent successfully. We'll get back to you within 24 hours!</p>
+        </div>
+    </div>
+
+    <style>
+        /* Thank You Modal Styles */
+        .thank-you-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 10000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .thank-you-modal.show {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            cursor: pointer;
+        }
+
+        .modal-content {
+            position: relative;
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            border-radius: 24px;
+            padding: 60px 50px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            transform: scale(0.8);
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5),
+                        0 0 0 1px rgba(99, 102, 241, 0.1),
+                        inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+        }
+
+        .thank-you-modal.show .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-primary);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 18px;
+        }
+
+        .modal-close:hover {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgba(239, 68, 68, 0.3);
+            color: #ef4444;
+            transform: rotate(90deg);
+        }
+
+        .modal-icon {
+            margin-bottom: 30px;
+        }
+
+        .success-checkmark {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto;
+        }
+
+        .check-icon {
+            width: 120px;
+            height: 120px;
+            position: relative;
+            border-radius: 50%;
+            box-sizing: content-box;
+            border: 4px solid #4ade80;
+            background: linear-gradient(135deg, rgba(74, 222, 128, 0.1), rgba(34, 197, 94, 0.1));
+            animation: scaleUp 0.5s ease;
+        }
+
+        @keyframes scaleUp {
+            0% {
+                transform: scale(0);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .check-icon::before {
+            content: '';
+            position: absolute;
+            top: 3px;
+            left: 11px;
+            width: 30px;
+            height: 60px;
+            border-right: 6px solid #4ade80;
+            border-top: 6px solid #4ade80;
+            transform: rotate(45deg);
+            opacity: 0;
+            animation: checkmark 0.5s ease 0.3s forwards;
+        }
+
+        @keyframes checkmark {
+            0% {
+                height: 0;
+                width: 0;
+                opacity: 1;
+            }
+            20% {
+                height: 0;
+                width: 30px;
+                opacity: 1;
+            }
+            40% {
+                height: 60px;
+                width: 30px;
+                opacity: 1;
+            }
+            100% {
+                height: 60px;
+                width: 30px;
+                opacity: 1;
+            }
+        }
+
+        .icon-circle {
+            top: -4px;
+            left: -4px;
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid rgba(74, 222, 128, 0.3);
+            animation: circlePulse 1s ease infinite;
+        }
+
+        @keyframes circlePulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.7;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .icon-line {
+            display: none;
+        }
+
+        .icon-fix {
+            display: none;
+        }
+
+        .modal-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .modal-message {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .modal-content {
+                padding: 50px 30px;
+            }
+
+            .modal-title {
+                font-size: 2rem;
+            }
+
+            .modal-message {
+                font-size: 1rem;
+            }
+
+            .success-checkmark,
+            .check-icon,
+            .icon-circle {
+                width: 100px;
+                height: 100px;
+            }
+
+            .check-icon::before {
+                left: 9px;
+                width: 25px;
+                height: 50px;
+                border-right: 5px solid #4ade80;
+                border-top: 5px solid #4ade80;
+            }
+
+            .icon-circle {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+
+    <script>
+        // Thank You Modal Functions
+        let modalTimeout;
+
+        function showThankYouModal() {
+            const modal = document.getElementById('thankYouModal');
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+
+            // Auto close after 5 seconds
+            modalTimeout = setTimeout(closeThankYouModal, 5000);
+        }
+
+        function closeThankYouModal() {
+            const modal = document.getElementById('thankYouModal');
+            modal.classList.remove('show');
+            document.body.style.overflow = '';
+            if (modalTimeout) {
+                clearTimeout(modalTimeout);
+            }
+        }
+
+        // Enhanced Form Submission Handler
+        // Form submission is handled by FormSubmit.co - no custom JavaScript needed
+        
+        // Handle placeholder translations
+        function updatePlaceholders() {
+            document.querySelectorAll('[data-translate-placeholder]').forEach(element => {
+                const key = element.getAttribute('data-translate-placeholder');
+                const lang = currentLanguage || 'en';
+                if (translations[lang] && translations[lang][key]) {
+                    element.placeholder = translations[lang][key];
+                }
+            });
+
+            // Translate select options
+            document.querySelectorAll('option[data-translate]').forEach(option => {
+                const key = option.getAttribute('data-translate');
+                const lang = currentLanguage || 'en';
+                if (translations[lang] && translations[lang][key]) {
+                    option.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        // Initial placeholder update
+        updatePlaceholders();
+
+        // Listen for language changes
+        const originalToggleLanguage = window.toggleLanguage;
+        window.toggleLanguage = function() {
+            if (originalToggleLanguage) {
+                originalToggleLanguage();
+            }
+            updatePlaceholders();
+        };
+    </script>
+</body>
+</html>

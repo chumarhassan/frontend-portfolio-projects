@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OKAAB | Strategic Ventures</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/okaab_logo.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'okaab-navy': '#0B1C33', 
+                        'okaab-gold': '#D4B886',  
+                        'okaab-cream': '#F5F2EB', 
+                        'okaab-dark': '#050E1A',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js"></script>
+</head>
+<body>
+
+<div class="loader" id="loader">
+    <div class="text-center relative">
+        
+        <img 
+            src="assets/okaab_logo.png" 
+            class="w-48 md:w-64 h-auto mx-auto mb-8 animate-pulse"
+            alt="OKAAB Logo"
+        >
+    </div>
+</div>
+
+
+    <div class="transition-curtain" id="curtain">
+        <div class="text-center opacity-0" id="curtain-logo">
+            <img 
+                src="assets/okaab_logo.png" 
+                class="w-48 md:w-64 h-auto mx-auto mb-8"
+                alt="OKAAB Logo"
+            >
+        </div>
+    </div>
+
+    <nav id="main-nav" class="fixed top-0 w-full z-50 px-6 py-2 flex justify-between items-center bg-okaab-gold/95 backdrop-blur-md shadow-lg transition-all duration-300 border-b border-white/10">
+        <a href="#" onclick="return navigateTo('home', event)" class="flex items-center gap-3 group">
+            <div class="bg-white rounded-full p-1.5 shadow-md transition-transform duration-300 group-hover:scale-110">
+                <img src="assets/okaab_logo.png" class="w-12 h-12 object-contain" alt="OKAAB Logo">
+            </div>
+            <span class="hidden md:block font-serif text-2xl tracking-widest font-bold text-okaab-navy group-hover:text-white transition-colors">OKAAB</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex gap-6 font-sans text-xs font-bold tracking-widest text-okaab-navy">
+            <button onclick="return navigateTo('home', event)" class="hover:text-white transition-colors" data-translate="nav_home">HOME</button>
+            <button onclick="return navigateTo('about', event)" class="hover:text-white transition-colors" data-translate="nav_about">ABOUT</button>
+            <button onclick="return navigateTo('contact', event)" class="hover:text-white transition-colors" data-translate="nav_contact">CONTACT</button>
+            <a href="https://momsnaturalfoods.nl/" target="_blank" class="flex items-center gap-2 bg-white/10 px-3 py-1.5 rounded-full hover:bg-white/20 transition-all" title="Visit Mom's Natural Foods">
+                <i class="ph-fill ph-heart animate-heartbeat"></i>
+                <span class="text-[0.625rem] opacity-80 hover:opacity-100">MOM'S</span>
+            </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <button onclick="toggleLanguage()" class="border border-okaab-navy px-4 py-1.5 rounded-full font-sans text-[0.625rem] font-bold tracking-widest text-okaab-navy hover:bg-okaab-navy hover:text-white transition-all">
+                <span id="lang-display">EN / NL</span>
+            </button>
+
+            <!-- Mobile Menu Button -->
+            <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg hover:bg-white/10 transition-all" id="mobile-menu-btn">
+                <svg class="w-6 h-6 text-okaab-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed top-[72px] left-0 right-0 bg-okaab-gold/98 backdrop-blur-md shadow-xl z-40 overflow-hidden transition-all duration-300 ease-in-out md:hidden" style="max-height: 0;">
+        <div class="px-6 py-4 space-y-3">
+            <button onclick="navigateTo('home', event); toggleMobileMenu();" class="mobile-nav-item w-full text-left px-4 py-3 rounded-lg font-sans text-sm font-bold tracking-widest text-okaab-navy hover:bg-white/20 transition-all" data-translate="nav_home">HOME</button>
+            <button onclick="navigateTo('about', event); toggleMobileMenu();" class="mobile-nav-item w-full text-left px-4 py-3 rounded-lg font-sans text-sm font-bold tracking-widest text-okaab-navy hover:bg-white/20 transition-all" data-translate="nav_about">ABOUT</button>
+            <button onclick="navigateTo('contact', event); toggleMobileMenu();" class="mobile-nav-item w-full text-left px-4 py-3 rounded-lg font-sans text-sm font-bold tracking-widest text-okaab-navy hover:bg-white/20 transition-all" data-translate="nav_contact">CONTACT</button>
+            <a href="https://momsnaturalfoods.nl/" target="_blank" class="mobile-nav-item flex items-center gap-3 px-4 py-3 rounded-lg bg-white/10 hover:bg-white/20 transition-all" title="Visit Mom's Natural Foods">
+                <i class="ph-fill ph-heart animate-heartbeat text-lg"></i>
+                <span class="font-sans text-sm font-bold tracking-widest text-okaab-navy">MOM'S NATURAL FOODS</span>
+            </a>
+        </div>
+    </div>
+
+    <main id="main-content" class="relative bg-gradient-to-br from-[#050E1A] via-[#0B1C33] to-[#1E3A8A] animate-gradient-bg min-h-screen text-white overflow-hidden">
+        
+        <div class="chroma-grid"></div>
+
+        <div id="home" class="page-section">
+            
+            <section class="min-h-screen w-full relative flex flex-col items-center justify-center overflow-hidden pt-24 pb-12">
+                <div class="absolute inset-0 z-0">
+                    <img id="hero-bg" src="https://images.unsplash.com/photo-1508596639572-132d9c125746?q=80&w=2574&auto=format&fit=crop" 
+                         class="w-full h-full object-cover opacity-20 scale-110 mix-blend-overlay" alt="Mountain Peak">
+                    <div class="absolute inset-0 bg-gradient-to-b from-okaab-navy/50 via-transparent to-okaab-navy/90"></div>
+                </div>
+
+                <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+                    <p class="font-sans text-okaab-gold text-sm md:text-base tracking-[0.5em] mb-8 blur-reveal font-bold animate-fade-in" data-translate="hero_tag">STRATEGIC EXCELLENCE</p>
+                    <h1 class="font-serif text-6xl md:text-8xl lg:text-9xl text-white mb-8 leading-none drop-shadow-2xl">
+                        <span class="block reveal-header word-slide" data-translate="hero_vision">Vision.</span>
+                        <span class="block reveal-header text-okaab-gold italic shimmer-gold word-slide" data-translate="hero_power" style="animation-delay: 0.3s">Power.</span>
+                        <span class="block reveal-header word-slide" data-translate="hero_precision" style="animation-delay: 0.6s">Precision.</span>
+                    </h1>
+                    <div class="w-[1px] h-24 bg-okaab-gold mx-auto mt-8 reveal-line animate-grow"></div>
+                </div>
+            </section>
+
+            <section class="py-32 relative overflow-hidden">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                        <div>
+                            <h2 class="font-serif text-5xl md:text-7xl mb-8 text-white" data-translate="venture_title">Our <span class="italic text-okaab-gold">Ventures</span></h2>
+                            <p class="font-sans text-lg font-light text-gray-200 leading-relaxed mb-10" data-translate="venture_desc">
+                                Just as the eagle oversees its domain, Okaab manages a diverse portfolio of high-impact businesses. From organic nutrition to industrial solutions.
+                            </p>
+                            <button onclick="navigateTo('about')" class="magnetic-btn text-sm font-bold tracking-[0.2em] border-b-2 border-okaab-gold pb-2 text-okaab-gold hover:text-white hover:border-white transition-colors" data-translate="btn_view_all">VIEW PORTFOLIO</button>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 gap-8">
+                            
+                            <a href="https://momsnaturalfoods.nl/" target="_blank" class="group block relative overflow-hidden bg-gradient-to-br from-okaab-navy to-okaab-gold p-10 shadow-lg hover:shadow-2xl transition-all duration-500 wing-clip transform hover:-translate-y-2 hover:scale-105 border border-white/10 venture-card">
+                                <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
+                                <div class="absolute top-0 right-0 p-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0">
+                                    <i class="ph ph-arrow-up-right text-2xl text-white"></i>
+                                </div>
+                                <div class="h-32 flex items-center justify-center opacity-90 group-hover:opacity-100 transition-all duration-500 transform group-hover:scale-110">
+                                    <img src="assets/moms_logo.webp" alt="Mom's Natural Foods" class="max-h-full max-w-full object-contain brightness-0 invert">
+                                </div>
+                                <p class="text-center text-xs text-white/80 mt-6 tracking-widest font-bold group-hover:text-white transition-colors duration-300" data-translate="venture_1_sub">ORGANIC NUTRITION</p>
+                            </a>
+
+                            <div class="group block relative overflow-hidden bg-gradient-to-br from-okaab-navy to-okaab-gold p-10 shadow-lg hover:shadow-2xl transition-all duration-500 wing-clip ml-0 md:ml-12 transform hover:-translate-y-2 hover:scale-105 border border-white/10 venture-card">
+                                <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
+                                <div class="h-32 flex items-center justify-center opacity-90 group-hover:opacity-100 transition-all duration-500 transform group-hover:scale-110">
+                                    <img src="assets/rootsgroup_logo.jpg" alt="Roots Group" class="max-h-full max-w-full object-contain brightness-0 invert" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                                    <h3 class="hidden font-sans text-2xl font-bold tracking-widest text-white">ROOTS GROUP</h3>
+                                </div>
+                                <p class="text-center text-xs text-white/80 mt-6 tracking-widest font-bold group-hover:text-white transition-colors duration-300" data-translate="venture_2_sub">INDUSTRIAL SOLUTIONS</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+  <section id="moms-brand-block" aria-labelledby="okaab-moms-heading">
+    <div class="okaab-wrapper">
+
+      <div class="okaab-hero">
+        <svg class="okaab-deco" viewBox="0 0 200 60" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#6a4ef7"/><stop offset="1" stop-color="#a17bff"/></linearGradient></defs>
+          <rect x="0" y="0" width="200" height="60" rx="12" fill="url(#g1)" opacity="0.12"/>
+        </svg>
+
+        <h2 id="okaab-moms-heading" class="okaab-title" data-translate="moms_brand_title">Moms Natural Foods — A Proud Brand of Okaab Group</h2>
+
+        <p class="okaab-sub" data-translate="moms_brand_desc">
+          Moms Natural Foods is an exclusive brand owned and operated by Okaab Group, delivering high-quality,
+          healthy, and sugar-free food products. Under Okaab’s vision of providing better lifestyle choices,
+          Moms Natural Foods focuses on natural, clean, and delicious products that support everyday wellness.
+        </p>
+      </div>
+
+      <div class="okaab-body">
+        <div class="okaab-left">
+          <p class="okaab-desc" data-translate="moms_range_desc">
+            Our range includes sugar-free chocolates, healthy snacks, and other pure natural food items — crafted
+            with care to offer great taste without compromising health.
+          </p>
+
+          <ul class="okaab-features" role="list" aria-label="What Okaab empowers Moms Natural Foods with">
+            <li class="okaab-feature-item"><span class="okaab-bullet">✔</span> <span data-translate="moms_feat_1">Strong quality standards</span></li>
+            <li class="okaab-feature-item"><span class="okaab-bullet">✔</span> <span data-translate="moms_feat_2">Research-based product development</span></li>
+            <li class="okaab-feature-item"><span class="okaab-bullet">✔</span> <span data-translate="moms_feat_3">A promise of natural and safe ingredients</span></li>
+            <li class="okaab-feature-item"><span class="okaab-bullet">✔</span> <span data-translate="moms_feat_4">A mission to promote healthier eating habits</span></li>
+          </ul>
+        </div>
+
+        <aside class="okaab-right" aria-labelledby="okaab-commit-heading">
+          <h3 id="okaab-commit-heading" class="okaab-right-title" data-translate="moms_commit_title">Our Commitment</h3>
+
+          <div class="okaab-right-scroll" tabindex="0">
+            <p class="okaab-right-text" data-translate="moms_commit_desc">
+              At Okaab, we believe in innovation, quality, and trust — and Moms Natural Foods is the perfect
+              reflection of that commitment. We ensure ingredient transparency, continuously improve formulations,
+              and support families seeking healthier alternatives.
+            </p>
+
+            <div class="okaab-cta">
+              <a class="okaab-cta-link" href="#" onclick="navigateTo('about')" data-translate="moms_cta">Learn more about Okaab Group</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </section>    
+            
+
+            <section class="py-12 relative">
+                <div class="max-w-7xl mx-auto px-6">
+                    <h2 class="font-serif text-4xl md:text-6xl mb-16 text-center text-white" data-translate="phil_title">Our <span class="italic text-okaab-gold">Philosophy</span></h2>
+                    
+                    <div class="bento-grid">
+                        <div class="spotlight-card p-8 flex flex-col justify-between bento-item-large group">
+                            <div class="text-okaab-gold text-4xl mb-4"><i class="ph ph-eye"></i></div>
+                            <div>
+                                <h3 class="font-serif text-3xl mb-2" data-translate="phil_vision_title">Visionary Leadership</h3>
+                                <p class="text-white/70 text-sm leading-relaxed" data-translate="phil_vision_desc">We don't just predict the future; we shape it. Our strategic foresight allows us to navigate complex markets with clarity and confidence.</p>
+                            </div>
+                            <div class="mt-4 w-full h-1 bg-white/10 overflow-hidden rounded-full">
+                                <div class="h-full bg-okaab-gold w-0 group-hover:w-full transition-all duration-1000 ease-out"></div>
+                            </div>
+                        </div>
+
+                        <div class="spotlight-card p-8 flex flex-col justify-center items-center text-center">
+                            <div class="text-okaab-gold text-4xl mb-4"><i class="ph ph-globe"></i></div>
+                            <h3 class="font-serif text-2xl mb-2" data-translate="phil_global_title">Global Reach</h3>
+                            <p class="text-white/70 text-xs" data-translate="phil_global_desc">Operating across continents, bridging cultures and markets.</p>
+                        </div>
+
+                        <div class="spotlight-card p-8 flex flex-col justify-center items-center text-center bento-item-tall">
+                            <div class="text-okaab-gold text-4xl mb-4"><i class="ph ph-plant"></i></div>
+                            <h3 class="font-serif text-2xl mb-2" data-translate="phil_growth_title">Sustainable Growth</h3>
+                            <p class="text-white/70 text-xs" data-translate="phil_growth_desc">Building businesses that endure and enrich the communities they serve.</p>
+                            <div class="mt-8 relative w-20 h-20">
+                                <div class="absolute inset-0 border-2 border-okaab-gold rounded-full animate-ping opacity-20"></div>
+                                <div class="absolute inset-0 border-2 border-white rounded-full flex items-center justify-center">
+                                    <span class="text-xs font-bold">100%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="spotlight-card p-8 flex flex-col justify-center items-center text-center">
+                            <div class="text-okaab-gold text-4xl mb-4"><i class="ph ph-handshake"></i></div>
+                            <h3 class="font-serif text-2xl mb-2" data-translate="phil_integrity_title">Integrity</h3>
+                            <p class="text-white/70 text-xs" data-translate="phil_integrity_desc">Trust is the currency of our business.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-32 relative overflow-hidden">
+                <div class="absolute inset-0 bg-okaab-gold/5 skew-y-3 transform origin-top-left scale-110"></div>
+                <div class="max-w-7xl mx-auto px-6 relative z-10">
+                    <div class="flex flex-col md:flex-row items-center gap-16">
+                        <div class="w-full md:w-1/2">
+                            <div class="relative group cursor-pointer" onclick="window.open('https://momsnaturalfoods.nl/', '_blank')">
+                                <div class="absolute -inset-1 bg-gradient-to-r from-okaab-gold to-purple-600 rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
+                                <div class="relative bg-okaab-navy ring-1 ring-gray-900/5 rounded-lg leading-none flex items-top justify-start space-x-6 p-10">
+                                    <img src="assets/moms_logo.webp" class="w-full h-auto object-contain brightness-0 invert group-hover:scale-105 transition-transform duration-500" alt="Mom's Natural">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 text-center md:text-left">
+                            <div class="inline-block px-3 py-1 mb-4 text-xs font-bold tracking-widest text-okaab-navy bg-okaab-gold rounded-full" data-translate="moms_tag">FEATURED VENTURE</div>
+                            <h2 class="font-serif text-5xl mb-6" data-translate="moms_title">Nature's Finest. <br><span class="italic text-okaab-gold">Delivered.</span></h2>
+                            <p class="text-white/80 text-lg mb-8 leading-relaxed" data-translate="moms_desc">
+                                Mom's Natural Foods represents our commitment to purity and health. Discover a world of organic excellence.
+                            </p>
+                            <a href="https://momsnaturalfoods.nl/" target="_blank" class="inline-flex items-center gap-2 text-okaab-gold hover:text-white transition-colors tracking-widest font-bold border-b border-okaab-gold pb-1">
+                                <span data-translate="moms_btn">VISIT WEBSITE</span> <i class="ph-bold ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-20 border-t border-white/5 bg-black/20 backdrop-blur-sm">
+                <div class="marquee-container">
+                    <div class="marquee-content flex gap-16 items-center opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                        <span class="text-2xl font-serif font-bold tracking-widest">MOM'S NATURAL FOODS</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">ROOTS GROUP</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">OKAAB</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">GLOBAL</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">VENTURES</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">MOM'S NATURAL FOODS</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">ROOTS GROUP</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">OKAAB</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">GLOBAL</span>
+                        <span class="text-2xl font-serif font-bold tracking-widest">VENTURES</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div id="about" class="page-section hidden pt-32 pb-20 px-6 min-h-screen">
+            <button onclick="return navigateTo('home', event)" class="mb-8 ml-0 lg:ml-16 flex items-center gap-2 text-okaab-gold hover:text-white transition-colors group">
+                <i class="ph ph-arrow-left text-xl group-hover:-translate-x-1 transition-transform"></i>
+                <span class="font-sans text-sm font-bold tracking-widest">BACK TO HOME</span>
+            </button>
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+                    <div class="relative">
+                        <div class="w-full h-[600px] bg-gray-800 wing-clip relative overflow-hidden shadow-2xl border-2 border-okaab-gold/30">
+                            <img src="assets/aboutus.jpeg" class="object-cover w-full h-full scale-110 hover:scale-100 transition-transform duration-[1.5s]" alt="Eagle Eye">
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <h1 class="font-serif text-6xl text-white mb-8">
+                            <span data-translate="about_head">The Spirit of</span><br>
+                            <span class="text-okaab-gold italic">Okaab.</span>
+                        </h1>
+                        <p class="font-sans text-lg text-gray-300 leading-loose mb-6" data-translate="about_body_1">
+                            Okaab (Eagle) symbolizes keen vision, power, and freedom. We embody these traits in every business we touch. Our philosophy is built on the belief that true growth requires the courage to soar above the ordinary.
+                        </p>
+                        <p class="font-sans text-lg text-gray-300 leading-loose mb-8" data-translate="about_body_2">
+                            With roots in tradition and eyes on the horizon, we bridge the gap between established markets and emerging opportunities.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-8 border-t border-okaab-gold/30 pt-8">
+                            <div>
+                                <span class="block text-5xl font-serif text-okaab-gold mb-2">15+</span>
+                                <span class="text-xs tracking-widest text-white" data-translate="stat_1">YEARS EXPERIENCE</span>
+                            </div>
+                            <div>
+                                <span class="block text-5xl font-serif text-okaab-gold mb-2">3</span>
+                                <span class="text-xs tracking-widest text-white" data-translate="stat_2">GLOBAL OFFICES</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="contact" class="page-section hidden pt-32 pb-20 px-6 min-h-screen">
+            <button onclick="return navigateTo('home', event)" class="mb-8 max-w-4xl mx-auto flex items-center gap-2 text-okaab-gold hover:text-white transition-colors group">
+                <i class="ph ph-arrow-left text-xl group-hover:-translate-x-1 transition-transform"></i>
+                <span class="font-sans text-sm font-bold tracking-widest">BACK TO HOME</span>
+            </button>
+            <div class="max-w-4xl mx-auto text-center mb-16">
+                <h1 class="font-serif text-6xl md:text-7xl mb-6 text-white" data-translate="contact_head">Get in <span class="text-okaab-gold italic">Touch</span></h1>
+                <p class="font-sans text-gray-300 text-lg" data-translate="contact_sub">Ready to elevate your business? Let's connect.</p>
+            </div>
+
+            <div class="max-w-2xl mx-auto bg-white/5 backdrop-blur-md p-12 shadow-2xl relative border border-okaab-gold/20">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-okaab-navy via-okaab-gold to-okaab-navy"></div>
+                
+                <form id="contact-form" action="https://formsubmit.co/a06cdd5dbcf2b32433ec6e6dcf3f6918" method="POST" class="space-y-8">
+                    <input type="hidden" name="_subject" value="New Submission from Okaab.nl">
+
+                    <div class="group">
+                        <label class="block text-xs font-bold tracking-widest text-okaab-gold mb-2" data-translate="form_name">NAME</label>
+                        <input type="text" name="name" required class="w-full border-b border-gray-500 py-2 text-xl text-white focus:outline-none focus:border-okaab-gold bg-transparent transition-colors placeholder-gray-600">
+                    </div>
+                    <div class="group">
+                        <label class="block text-xs font-bold tracking-widest text-okaab-gold mb-2" data-translate="form_email">EMAIL</label>
+                        <input type="email" name="email" required class="w-full border-b border-gray-500 py-2 text-xl text-white focus:outline-none focus:border-okaab-gold bg-transparent transition-colors">
+                    </div>
+                    <div class="group">
+                        <label class="block text-xs font-bold tracking-widest text-okaab-gold mb-2" data-translate="form_msg">MESSAGE</label>
+                        <textarea name="message" rows="3" required class="w-full border-b border-gray-500 py-2 text-xl text-white focus:outline-none focus:border-okaab-gold bg-transparent transition-colors"></textarea>
+                    </div>
+                    <button type="submit" id="submit-btn" class="magnetic-btn w-full bg-okaab-gold text-okaab-navy py-4 font-sans text-sm font-bold tracking-[0.3em] hover:bg-white hover:text-okaab-navy transition-all duration-300 transform hover:scale-[1.02] shadow-lg" data-translate="form_btn">
+                        SEND INQUIRY
+                    </button>
+                </form>
+            </div>
+
+            <div class="max-w-6xl mx-auto mt-24 grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+                <div class="bg-white/5 p-8 border border-white/10 hover:border-okaab-gold transition-colors group text-center">
+                    <div class="text-okaab-gold text-3xl mb-4 group-hover:scale-110 transition-transform inline-block"><i class="ph ph-map-pin"></i></div>
+                    <h4 class="font-serif text-xl text-white mb-2" data-translate="contact_hq_title">Headquarters</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-translate="contact_hq_desc">
+                         Keienbergweg 38A,<br>
+                         1101 GC Amsterdam, Netherlands
+                    </p>
+                </div>
+                <div class="bg-white/5 p-8 border border-white/10 hover:border-okaab-gold transition-colors group text-center">
+                    <div class="text-okaab-gold text-3xl mb-4 group-hover:scale-110 transition-transform inline-block"><i class="ph ph-phone"></i></div>
+                    <h4 class="font-serif text-xl text-white mb-2" data-translate="contact_phone_title">Phone</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                       +31 639216200<br>
+                        Mon-Fri, 9am - 6pm CET
+                    </p>
+                </div>
+                <div class="bg-white/5 p-8 border border-white/10 hover:border-okaab-gold transition-colors group text-center">
+                    <div class="text-okaab-gold text-3xl mb-4 group-hover:scale-110 transition-transform inline-block"><i class="ph ph-envelope-simple"></i></div>
+                    <h4 class="font-serif text-xl text-white mb-2" data-translate="contact_email_title">Email</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        info@okaab.com<br>
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-6xl mx-auto mt-24">
+                <h2 class="font-serif text-4xl text-center text-white mb-12">Global <span class="text-okaab-gold italic">Presence</span></h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="media-card bg-black/40 backdrop-blur-sm rounded-xl p-2 h-[400px] group">
+                        <div class="absolute top-4 left-4 z-10 bg-okaab-navy/90 px-4 py-1 rounded-full border border-okaab-gold/30">
+                            <span class="text-xs font-bold tracking-widest text-okaab-gold flex items-center gap-2">
+                                <i class="ph ph-map-pin-line"></i> LIVE LOCATION
+                            </span>
+                        </div>
+                  
+                        <iframe src="https://www.google.com/maps/embed?pb=!4v1764086277854!6m8!1m7!1sC1pzzl05AqLn33RFRpT6dg!2m2!1d52.30845247184122!2d4.93317251848665!3f313.71613!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                    <div class="media-card bg-black/40 backdrop-blur-sm rounded-xl p-2 h-[400px] group relative">
+                        <div class="absolute top-4 left-4 z-10 bg-okaab-navy/90 px-4 py-1 rounded-full border border-okaab-gold/30">
+                            <span class="text-xs font-bold tracking-widest text-okaab-gold flex items-center gap-2">
+                                <i class="ph ph-video-camera"></i> OFFICE TOUR
+                            </span>
+                        </div>
+                        <video 
+                            class="w-full h-full object-cover rounded-lg opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+                            autoplay muted loop playsinline
+                            poster="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2301&auto=format&fit=crop">
+                            <source src="assets/office_tour.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        
+                        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                            <div class="w-16 h-16 rounded-full bg-white/10 backdrop-blur-md border border-white/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <i class="ph ph-play-fill text-3xl text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="bg-okaab-gold text-okaab-navy py-6 px-6 border-t-4 border-okaab-navy relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
+                <div class="absolute -top-24 -left-24 w-64 h-64 rounded-full bg-white blur-3xl"></div>
+                <div class="absolute -bottom-24 -right-24 w-64 h-64 rounded-full bg-white blur-3xl"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-6 relative z-10">
+                
+                <div class="flex flex-col items-center md:items-start space-y-3">
+                    <div class="bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-xl border-4 border-white/50">
+                        <img src="assets/okaab_logo.png" class="w-10 h-auto" alt="OKAAB">
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="font-serif text-xl tracking-widest font-bold mb-1">OKAAB</h3>
+                        <p class="text-[10px] font-bold tracking-widest opacity-70" data-translate="footer_tag">STRATEGIC VENTURES</p>
+                    </div>
+                </div>
+
+                <div class="text-center md:text-left">
+                    <h4 class="font-bold text-xs tracking-widest mb-3 border-b border-okaab-navy/20 pb-1 inline-block md:block" data-translate="footer_explore">EXPLORE</h4>
+                    <ul class="space-y-2 text-xs font-medium">
+                        <li><a href="#" onclick="return navigateTo('home', event)" class="hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2"><i class="ph-bold ph-house"></i> <span data-translate="nav_home">Home</span></a></li>
+                        <li><a href="#" onclick="return navigateTo('about', event)" class="hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2"><i class="ph-bold ph-info"></i> <span data-translate="nav_about">About Us</span></a></li>
+                        <li><a href="#" onclick="return navigateTo('contact', event)" class="hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2"><i class="ph-bold ph-envelope"></i> <span data-translate="nav_contact">Contact</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="text-center md:text-left">
+                    <h4 class="font-bold text-xs tracking-widest mb-3 border-b border-okaab-navy/20 pb-1 inline-block md:block" data-translate="footer_ventures">VENTURES</h4>
+                    <ul class="space-y-2 text-xs font-medium">
+                        <li>
+                            <a href="https://momsnaturalfoods.nl/" target="_blank" class="hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2 group">
+                                <i class="ph-bold ph-plant text-green-800 group-hover:text-white"></i> Mom's Natural Foods
+                            </a>
+                        </li>
+                        <li>
+                            <span class="opacity-60 flex items-center justify-center md:justify-start gap-2 cursor-not-allowed">
+                                <i class="ph-bold ph-gear"></i> Roots Group
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="text-center md:text-right flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-xs tracking-widest mb-3 border-b border-okaab-navy/20 pb-1 inline-block md:block" data-translate="footer_connect">CONNECT</h4>
+                        <div class="flex justify-center md:justify-end gap-3 text-xl mb-3">
+                            <a href="https://www.instagram.com/okaab.nl?igsh=MXA4MWRrOHcybWl1Zg==" class="bg-white/20 p-2 rounded-full hover:bg-white hover:text-okaab-navy transition-all hover:-translate-y-1"><i class="ph-fill ph-instagram-logo"></i></a>
+                            <a href="https://www.facebook.com/share/1FxPkzH4a3/" class="bg-white/20 p-2 rounded-full hover:bg-white hover:text-okaab-navy transition-all hover:-translate-y-1"><i class="ph-fill ph-facebook-logo"></i></a>
+                            <a href="https://www.linkedin.com/company/okaab/" class="bg-white/20 p-2 rounded-full hover:bg-white hover:text-okaab-navy transition-all hover:-translate-y-1"><i class="ph-fill ph-linkedin-logo"></i></a>
+                        </div>
+                    </div>
+                    <p class="text-[10px] tracking-widest font-bold opacity-60">
+                        &copy; 2025 OKAAB.<br>ALL RIGHTS RESERVED.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <div class="floating-fab" onclick="window.open('https://momsnaturalfoods.nl/', '_blank')" title="Visit Mom's Natural">
+            <img src="assets/moms_logo.webp" class="w-8 h-8 object-contain" alt="Mom's">
+        </div>
+
+        <div id="popup-toast" class="popup-toast">
+            <div class="flex items-start gap-3">
+                <div class="bg-okaab-gold p-2 rounded-full text-okaab-navy">
+                    <i class="ph-fill ph-star"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-okaab-gold mb-1">Did you know?</h4>
+                    <p class="text-xs text-white/80">Mom's Natural Foods offers premium organic products worldwide.</p>
+                    <a href="https://momsnaturalfoods.nl/" target="_blank" class="text-[10px] underline mt-2 block hover:text-white">Check it out</a>
+                </div>
+                <button onclick="closePopup()" class="text-white/50 hover:text-white"><i class="ph ph-x"></i></button>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>

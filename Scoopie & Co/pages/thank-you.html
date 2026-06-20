@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thank you for your cake request. Scoopie &amp; Co will review your order and get back to you soon." />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Thank You | Scoopie &amp; Co</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .thankyou-shell {
+      min-height: calc(100vh - 84px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(3rem, 8vw, 7rem) 1rem;
+    }
+    .thankyou-card {
+      position: relative;
+      max-width: 600px;
+      width: 100%;
+      padding: clamp(2.5rem, 6vw, 4rem) clamp(2rem, 5vw, 3.5rem);
+      text-align: center;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(207, 100, 106, 0.22);
+      border-radius: var(--radius);
+      box-shadow: 0 28px 80px rgba(74, 47, 42, 0.14);
+      overflow: hidden;
+    }
+    .thankyou-card::before {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 11px;
+      content: "";
+      background: radial-gradient(circle at 8px 11px, transparent 8px, rgba(246, 200, 205, 0.86) 9px 15px, transparent 16px) repeat-x;
+      background-size: 30px 15px;
+    }
+    .thankyou-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 1.8rem;
+      background: var(--blush-soft);
+      border: 2px solid rgba(207, 100, 106, 0.28);
+      border-radius: 50%;
+      animation: popIn 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+    .thankyou-icon svg {
+      width: 42px;
+      height: 42px;
+      stroke: var(--rose);
+    }
+    @keyframes popIn {
+      from { transform: scale(0.4); opacity: 0; }
+      to   { transform: scale(1);   opacity: 1; }
+    }
+    .thankyou-card .eyebrow { margin-bottom: 0.6rem; }
+    .thankyou-card h1 {
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      margin-bottom: 1.1rem;
+    }
+    .thankyou-card p {
+      color: var(--cocoa-soft);
+      font-size: 1rem;
+      line-height: 1.7;
+      margin: 0 0 0.6rem;
+    }
+    .thankyou-divider {
+      width: 48px;
+      height: 3px;
+      margin: 1.6rem auto;
+      background: linear-gradient(90deg, var(--blush), var(--rose));
+      border-radius: 999px;
+    }
+    .thankyou-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .confetti {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .confetti-piece {
+      position: absolute;
+      top: -24px;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      animation: confettiFall linear forwards;
+    }
+    @keyframes confettiFall {
+      to { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-splash" aria-hidden="true"><img src="../assets/images/scoopie-logo.jpeg" alt="" /><span>Scoopie &amp; Co</span></div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="../index.html" data-transition><img src="../assets/images/scoopie-logo.jpeg" alt="Scoopie &amp; Co logo" /><span>Scoopie &amp; Co</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Open menu</span><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html" data-transition>Home</a>
+        <a href="about.html" data-transition>About</a>
+        <a href="cakes.html" data-transition>Cakes</a>
+        <a href="gifts.html" data-transition>Gifts</a>
+        <a href="menu.html" data-transition>Menu</a>
+        <a href="contact.html" data-transition>Contact</a>
+      </div>
+      <a class="nav-cta" href="contact.html#order" data-transition>Order request</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="confetti" aria-hidden="true" id="confetti-canvas"></div>
+
+    <div class="thankyou-shell">
+      <div class="thankyou-card reveal is-visible">
+        <div class="thankyou-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <p class="eyebrow">Request received</p>
+        <h1>Thank you for your order!</h1>
+        <p>Your cake request has been sent to Scoopie &amp; Co. We will review the details and get back to you with availability and pricing as soon as possible.</p>
+        <p>If you have any urgent questions, feel free to reach out directly at <a href="mailto:Scoopieandco@outlook.com" style="color:var(--rose);font-weight:700;">Scoopieandco@outlook.com</a></p>
+
+        <div class="thankyou-divider" aria-hidden="true"></div>
+
+        <div class="thankyou-actions">
+          <a class="button primary" href="../index.html" data-transition>Back to home</a>
+          <a class="button secondary" href="cakes.html" data-transition>Browse more cakes</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="../index.html" data-transition><img src="../assets/images/scoopie-logo.jpeg" alt="Scoopie &amp; Co logo" /><div><p>Scoopie &amp; Co</p><span>Homemade cakes, cupcakes and desserts in Sweden.</span></div></a>
+    <div class="footer-columns">
+      <div><h2>Explore</h2><nav><a href="about.html" data-transition>About</a><a href="cakes.html" data-transition>Cakes</a><a href="gifts.html" data-transition>Gifts</a><a href="menu.html" data-transition>Menu</a><a href="contact.html" data-transition>Contact</a></nav></div>
+      <div><h2>Support</h2><nav><a href="contact.html#order" data-transition>Order form</a><a href="sitemap.html" data-transition>Sitemap</a><a href="cookies.html" data-transition>Cookie policy</a></nav></div>
+      <div><h2>Contact</h2><p><a class="footer-email" href="mailto:Scoopieandco@outlook.com">Scoopieandco@outlook.com</a></p>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://www.tiktok.com/@scoopieandco" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.2c.9 1.1 2 1.8 3.4 2v3.1c-1.4-.1-2.7-.5-3.8-1.2v5.9c0 3.5-2.3 5.8-5.7 5.8-3 0-5.2-1.9-5.2-4.7 0-3 2.4-5 5.8-4.8.3 0 .6.1.9.1v3.2c-.3-.1-.7-.2-1.1-.2-1.4 0-2.3.7-2.3 1.7s.8 1.7 1.9 1.7c1.4 0 2.2-.8 2.2-2.5V3.2h3.1c.1.7.3 1.4.8 2z"/></svg></a>
+          <a href="https://www.instagram.com/scoopieandco/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zm4.5 3.8a4.2 4.2 0 1 1 0 8.4 4.2 4.2 0 0 1 0-8.4zm0 2a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4zM17.2 6.7a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script>
+    // Confetti burst on load
+    (function () {
+      const canvas = document.getElementById("confetti-canvas");
+      if (!canvas) return;
+      const colors = ["#f6c8cd", "#cf646a", "#f4d46a", "#2f6790", "#fde6e8", "#fff8f0"];
+      const count = 72;
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement("span");
+        el.className = "confetti-piece";
+        el.style.cssText = [
+          `left:${Math.random() * 100}%`,
+          `background:${colors[Math.floor(Math.random() * colors.length)]}`,
+          `width:${6 + Math.random() * 8}px`,
+          `height:${6 + Math.random() * 8}px`,
+          `border-radius:${Math.random() > 0.5 ? "50%" : "2px"}`,
+          `animation-duration:${2.2 + Math.random() * 2.8}s`,
+          `animation-delay:${Math.random() * 1.2}s`,
+          `opacity:${0.7 + Math.random() * 0.3}`,
+        ].join(";");
+        canvas.appendChild(el);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About FriendsCleaningUp - Learn about our mission, values, and commitment to excellence in cleaning services.">
+    <title>About Us | FriendsCleaningUp</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="preloader">
+        <div class="logo-container">
+            <div class="logo-circle">
+                <img src="img/logo.png" alt="FriendsCleaningUp Logo" style="width: 80%; height: 80%; object-fit: contain;">
+                <div class="logo-dot"></div>
+            </div>
+        </div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+    <div class="scroll-progress"></div>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand">
+                <div class="navbar-logo-icon">
+                    <img src="img/logo.png" alt="FriendsCleaningUp Logo">
+                </div>
+                <div class="navbar-logo-text">FriendsCleaningUp</div>
+            </a>
+            <div class="navbar-menu">
+                <a href="index.html" class="nav-link" data-translate="navHome">Home</a>
+                <a href="about.html" class="nav-link" data-translate="navAbout">About</a>
+                <a href="services.html" class="nav-link" data-translate="navServices">Services</a>
+                <a href="portfolio.html" class="nav-link" data-translate="navPortfolio">Portfolio</a>
+                <a href="contact.html" class="nav-link" data-translate="navContact">Contact</a>
+                <div class="language-toggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe"></i>
+                    <span>EN</span>
+                </div>
+                <div class="navbar-cta">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        <span data-translate="navBookNow">Book Now</span>
+                    </a>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    <section class="hero" style="min-height: 60vh; padding: 180px 0 100px; background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(15, 23, 42, 0.7)), url('img/about.jpg') center/cover no-repeat;">
+        <div class="floating-blob blob-1"></div>
+        <div class="floating-blob blob-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-users"></i>
+                    <span data-translate="aboutBadge">About FriendsCleaningUp</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-translate="aboutTitle1">Cleaning Excellence</span><br>
+                    <span class="gradient-text" data-translate="aboutTitle2">Since 2009</span>
+                </h1>
+                <p class="hero-description" data-translate="aboutDescription">
+                    Your trusted partner for premium cleaning services in the Netherlands
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img/team-1.jpg" alt="FriendsCleaningUp Team" style="box-shadow: 0 20px 60px rgba(99, 102, 241, 0.3);">
+                </div>
+                <div class="about-text">
+                    <div class="section-badge" data-translate="aboutStoryBadge">Our Story</div>
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">
+                        <span data-translate="aboutStoryTitle1">Committed to</span> <span class="gradient-text" data-translate="aboutStoryTitle2">Excellence</span>
+                    </h2>
+                    <p data-translate="aboutStoryP1">
+                        Founded in 2009, FriendsCleaningUp has grown from a small local business to one of the Netherlands' most trusted cleaning service providers. Our journey began with a simple mission: to deliver exceptional cleaning services that transform spaces and exceed expectations.
+                    </p>
+                    <p data-translate="aboutStoryP2">
+                        With over 15 years of experience, we've perfected our craft and built a reputation for reliability, professionalism, and attention to detail. Our team of trained professionals uses cutting-edge techniques and eco-friendly products to ensure every space we clean shines.
+                    </p>
+                    <p data-translate="aboutStoryP3">
+                        Today, we proudly serve hundreds of satisfied clients across residential and commercial sectors, maintaining our commitment to quality and customer satisfaction that has been our hallmark from day one.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge" data-translate="aboutValuesBadge">Our Values</div>
+                <h2 class="section-title" data-translate="aboutValuesTitle">What Drives <span class="gradient-text">Us</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="glass-card service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="aboutValue1Title">Quality First</h3>
+                    <p class="service-description" data-translate="aboutValue1Desc">
+                        We never compromise on quality. Every job is executed with meticulous attention to detail and the highest standards.
+                    </p>
+                </div>
+                <div class="glass-card service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="aboutValue2Title">Integrity</h3>
+                    <p class="service-description" data-translate="aboutValue2Desc">
+                        Honesty and transparency guide everything we do. We build trust through consistent, reliable service.
+                    </p>
+                </div>
+                <div class="glass-card service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="aboutValue3Title">Sustainability</h3>
+                    <p class="service-description" data-translate="aboutValue3Desc">
+                        Environmental responsibility is core to our operations. We use eco-friendly products and sustainable practices.
+                    </p>
+                </div>
+                <div class="glass-card service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="aboutValue4Title">Innovation</h3>
+                    <p class="service-description" data-translate="aboutValue4Desc">
+                        We continuously evolve our methods and adopt new technologies to deliver better results for our clients.
+                    </p>
+                </div>
+                <div class="glass-card service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="aboutValue5Title">Customer Focus</h3>
+                    <p class="service-description" data-translate="aboutValue5Desc">
+                        Your satisfaction is our priority. We listen, adapt, and deliver services tailored to your unique needs.
+                    </p>
+                </div>
+                <div class="glass-card service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3 class="service-title" data-translate="aboutValue6Title">Team Excellence</h3>
+                    <p class="service-description" data-translate="aboutValue6Desc">
+                        Our trained, dedicated team is our greatest asset. We invest in their growth and well-being.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label" data-translate="aboutStatClients">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label" data-translate="aboutStatYears">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label" data-translate="aboutStatTeam">Expert Team</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="10000">0</div>
+                    <div class="stat-label" data-translate="aboutStatProjects">Projects Completed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge" data-translate="aboutAdvBadge">Why Choose FriendsCleaningUp</div>
+                <h2 class="section-title" data-translate="aboutAdvTitle">The FriendsCleaningUp <span class="gradient-text">Advantage</span></h2>
+            </div>
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="aboutAdv1Title">Certified & Licensed</h4>
+                        <p data-translate="aboutAdv1Desc">Fully certified professionals with industry-recognized credentials</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="aboutAdv2Title">Insured & Bonded</h4>
+                        <p data-translate="aboutAdv2Desc">Comprehensive insurance coverage for your complete peace of mind</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="aboutAdv3Title">Professional Equipment</h4>
+                        <p data-translate="aboutAdv3Desc">State-of-the-art tools and eco-friendly cleaning products</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="aboutAdv4Title">Flexible Scheduling</h4>
+                        <p data-translate="aboutAdv4Desc">We work around your schedule, including weekends and evenings</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="aboutAdv5Title">Transparent Pricing</h4>
+                        <p data-translate="aboutAdv5Desc">No hidden fees - clear, upfront pricing for all our services</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h4 data-translate="aboutAdv6Title">Satisfaction Guarantee</h4>
+                        <p data-translate="aboutAdv6Desc">100% satisfaction or we'll make it right - no questions asked</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">Our Team</div>
+                <h2 class="section-title">Meet Our <span class="gradient-text">Experts</span></h2>
+                <p class="section-description">Dedicated professionals committed to excellence in every clean</p>
+            </div>
+            <div class="services-grid">
+                <div class="glass-card service-card" style="text-align: center;">
+                    <img src="img/team-1.jpg" alt="Team Member" style="width: 150px; height: 150px; object-fit: cover; object-position: center center; border-radius: 50%; margin: 0 auto 20px; border: 4px solid rgba(99, 102, 241, 0.3); display: block;">
+                    <h3 class="service-title" data-translate="team1Name">Emma van der Berg</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 15px;" data-translate="team1Role">Operations Manager</p>
+                    <p class="service-description" data-translate="team1Desc">
+                        With 12 years in the cleaning industry, Emma ensures every project meets our highest standards. She oversees team training and quality control.
+                    </p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <img src="img/team-2.jpg" alt="Team Member" style="width: 150px; height: 150px; object-fit: cover; object-position: center center; border-radius: 50%; margin: 0 auto 20px; border: 4px solid rgba(99, 102, 241, 0.3); display: block;">
+                    <h3 class="service-title" data-translate="team2Name">Lucas de Vries</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 15px;" data-translate="team2Role">Commercial Services Lead</p>
+                    <p class="service-description" data-translate="team2Desc">
+                        Lucas specializes in large-scale commercial cleaning projects. His attention to detail and efficiency has earned praise from corporate clients.
+                    </p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <img src="img/team-3.jpg" alt="Team Member" style="width: 150px; height: 150px; object-fit: cover; object-position: center center; border-radius: 50%; margin: 0 auto 20px; border: 4px solid rgba(99, 102, 241, 0.3); display: block;">
+                    <h3 class="service-title" data-translate="team3Name">Sophie Jansen</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 15px;" data-translate="team3Role">Residential Services Expert</p>
+                    <p class="service-description" data-translate="team3Desc">
+                        Sophie's warm personality and meticulous work have made her a favorite among our residential clients. She specializes in deep cleaning and organization.
+                    </p>
+                </div>
+                <div class="glass-card service-card" style="text-align: center;">
+                    <img src="img/team-4.jpg" alt="Team Member" style="width: 150px; height: 150px; object-fit: cover; object-position: center center; border-radius: 50%; margin: 0 auto 20px; border: 4px solid rgba(99, 102, 241, 0.3); display: block;">
+                    <h3 class="service-title" data-translate="team4Name">David Bakker</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 15px;" data-translate="team4Role">Eco-Solutions Specialist</p>
+                    <p class="service-description" data-translate="team4Desc">
+                        David leads our green cleaning initiatives, researching and implementing the most effective eco-friendly products and sustainable practices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge">Recognized Excellence</div>
+                <h2 class="section-title">Awards & <span class="gradient-text">Certifications</span></h2>
+                <p class="section-description">Trusted certifications and industry recognition</p>
+            </div>
+            <div class="services-grid">
+                <div class="glass-card" style="text-align: center; padding: 50px;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">🏆</div>
+                    <h3 style="color: var(--text-primary); margin-bottom: 15px; font-size: 1.3rem;" data-translate="award1Title">ISO 9001 Certified</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;" data-translate="award1Desc">Quality management systems certified. Our processes meet international standards for consistent, high-quality cleaning services.</p>
+                </div>
+                <div class="glass-card" style="text-align: center; padding: 50px;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">🌿</div>
+                    <h3 style="color: var(--text-primary); margin-bottom: 15px; font-size: 1.3rem;" data-translate="award2Title">Green Seal Certified</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;" data-translate="award2Desc">Environmentally responsible cleaning practices. We use eco-friendly products and sustainable methods to protect our planet.</p>
+                </div>
+                <div class="glass-card" style="text-align: center; padding: 50px;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">⭐</div>
+                    <h3 style="color: var(--text-primary); margin-bottom: 15px; font-size: 1.3rem;" data-translate="award3Title">Best Service Award 2024</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;" data-translate="award3Desc">Recognized as Netherlands' top cleaning service provider for exceptional customer satisfaction and service excellence.</p>
+                </div>
+                <div class="glass-card" style="text-align: center; padding: 50px;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">🛡️</div>
+                    <h3 style="color: var(--text-primary); margin-bottom: 15px; font-size: 1.3rem;" data-translate="award4Title">Fully Insured & Bonded</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;" data-translate="award4Desc">Comprehensive liability insurance and bonding. Your property and belongings are fully protected during our service.</p>
+                </div>
+                <div class="glass-card" style="text-align: center; padding: 50px;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">👥</div>
+                    <h3 style="color: var(--text-primary); margin-bottom: 15px; font-size: 1.3rem;" data-translate="award5Title">Trained Professionals</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;" data-translate="award5Desc">All staff undergo rigorous training programs and background checks. Safety and professionalism guaranteed.</p>
+                </div>
+                <div class="glass-card" style="text-align: center; padding: 50px;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">💎</div>
+                    <h3 style="color: var(--text-primary); margin-bottom: 15px; font-size: 1.3rem;" data-translate="award6Title">Premium Member ARCSI</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;" data-translate="award6Desc">Association of Residential Cleaning Services International member. Committed to industry best practices and continuous improvement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="glass-card" style="text-align: center; padding: 80px 60px;">
+                <div class="section-badge" data-translate="aboutCTABadge">Join Our Happy Clients</div>
+                <h2 class="section-title" style="margin-bottom: 30px;">
+                    <span data-translate="aboutCTATitle">Experience the Difference</span>
+                </h2>
+                <p class="section-description" style="margin-bottom: 50px; max-width: 700px; margin-left: auto; margin-right: auto;" data-translate="aboutCTADesc">
+                    Ready to experience premium cleaning services? Contact us today for a free consultation and quote.
+                </p>
+                <div class="hero-cta">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i>
+                        <span data-translate="aboutCTABtn1">Get In Touch</span>
+                    </a>
+                    <a href="services.html" class="btn btn-outline btn-lg">
+                        <i class="fas fa-th"></i>
+                        <span data-translate="aboutCTABtn2">View Services</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon"><img src="img/logo.png" alt="FriendsCleaningUp Logo"></div>
+                            <div class="footer-logo-text">FriendsCleaningUp</div>
+                        </div>
+                        <p class="footer-description" data-translate="footerDescription">
+                            Premium cleaning services in Netherlands. We bring excellence, reliability, and sparkle to every space we touch.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Residential Cleaning</a></li>
+                            <li><a href="services.html">Commercial Cleaning</a></li>
+                            <li><a href="services.html">Deep Cleaning</a></li>
+                            <li><a href="services.html">Carpet Cleaning</a></li>
+                            <li><a href="services.html">Window Cleaning</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-widget">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-phone"></i> +31 639216200</li>
+                            <li><i class="fas fa-envelope"></i> hello@friendscleaningup.com</li>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Business District, Amsterdam</li>
+                            <li><i class="fas fa-clock"></i> Mon-Sat: 8AM-8PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-inner">
+                    <p class="copyright" data-translate="footerCopyright">&copy; 2025 FriendsCleaningUp. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html" data-translate="footerPrivacy">Privacy Policy</a>
+                        <a href="terms.html" data-translate="footerTerms">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    <a href="https://wa.me/31639216200?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20cleaning%20services" class="whatsapp-float" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

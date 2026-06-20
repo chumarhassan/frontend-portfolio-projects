@@ -1,0 +1,11 @@
+# Robots.txt for Roots Group of Companies
+# Website: https://rootsgroupofservices.nl
+
+User-agent: *
+Allow: /
+
+# Disallow image directory from indexing (optional)
+Disallow: /images/
+
+# Sitemap location
+Sitemap: https://rootsgroupofservices.nl/sitemap.xml
